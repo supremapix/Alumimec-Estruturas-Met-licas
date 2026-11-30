@@ -1,5 +1,5 @@
 export const CONSTRUCTION_BASE = "/construcoes";
-export const COMMERCIAL_WHATSAPP = "https://wa.me/5541996646761?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Engeum%20e%20quero%20um%20or%C3%A7amento%20para%20obra%20comercial.";
+export const COMMERCIAL_REFERRAL_URL = "https://engeumengenharia.com.br/";
 export const CONSTRUCTION_TITLE = "Construções comerciais, industriais e rurais";
 export const CONSTRUCTION_DESCRIPTION =
   "Barracões, galpões, lojas, escritórios, depósitos, alojamentos e estruturas rurais em Steel Frame e estruturas leves. Consulte o sistema adequado ao projeto.";

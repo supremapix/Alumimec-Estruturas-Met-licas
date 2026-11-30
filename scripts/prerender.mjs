@@ -66,7 +66,7 @@ async function main() {
       const { html, head, htmlAttributes } = render(route.path);
       if (route.type === "construction") {
         const photos = [...html.matchAll(/src="(\/construcoes-media\/[^\"]+)"/g)];
-        const primaryContact = "https://wa.me/5541996646761?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Engeum%20e%20quero%20um%20or%C3%A7amento%20para%20obra%20comercial.";
+        const primaryContact = "https://engeumengenharia.com.br/";
         if ((html.match(/<h1(?:\s[^>]*)?>/g) || []).length !== 1 ||
           !head.includes('href="https://www.alumimec.com.br' + route.path + '"') ||
           html.split('href="' + primaryContact + '"').length < 3 ||
