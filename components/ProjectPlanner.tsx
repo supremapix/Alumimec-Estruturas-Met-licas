@@ -55,12 +55,17 @@ const prompts = [
 export default function ProjectPlanner({ city }: { city: string }) {
   const [service, setService] = useState(0);
   const [stage, setStage] = useState("Construção nova");
+  const preliminaryStage = "Ainda estou escolhendo o terreno";
+  const isCampoLargo = city === "Campo Largo";
+  const preliminary = isCampoLargo && stage === preliminaryStage;
   const [place, setPlace] = useState("");
   const [notes, setNotes] = useState("");
   const names =
     territory.municipalities.find((m) => m.city === city)?.names ?? [];
   const topic = prompts[service];
-  const subject = `Quero planejar ${SERVICES[service].title.toLowerCase()} em ${place.trim() ? place.trim() + ", " : ""}${city}.\nObjetivo: ${topic.goal}.\nSituação: ${stage}.\n${notes.trim() ? "Informações iniciais: " + notes.trim() + "\n" : ""}Vou complementar com endereço, CEP, fotos e medidas aproximadas. Gostaria de combinar a avaliação do projeto e o atendimento no local da obra.`;
+  const standardSubject = `Quero planejar ${SERVICES[service].title.toLowerCase()} em ${place.trim() ? place.trim() + ", " : ""}${city}.\nObjetivo: ${topic.goal}.\nSituação: ${stage}.\n${notes.trim() ? "Informações iniciais: " + notes.trim() + "\n" : ""}Vou complementar com endereço, CEP, fotos e medidas aproximadas. Gostaria de combinar a avaliação do projeto e o atendimento no local da obra.`;
+  const preliminarySubject = `Quero conversar sobre ${SERVICES[service].title.toLowerCase()} em Campo Largo. Ainda estou escolhendo o terreno.\n${place.trim() ? `Bairro ou referência: ${place.trim()}.\n` : ""}${notes.trim() ? `Informações iniciais: ${notes.trim()}\n` : ""}Gostaria de conversar sobre finalidade, área aproximada, acesso para veículos ou carga e prazo desejado.`;
+  const subject = preliminary ? preliminarySubject : standardSubject;
   const message = `Olá, Alumimec! ${subject}`;
   return (
     <section className="section wrap project-planner" id="planejar">
@@ -71,6 +76,11 @@ export default function ProjectPlanner({ city }: { city: string }) {
         desloca ao local da obra; projeto, acesso e agendamento são avaliados
         com a equipe.
       </p>
+      {isCampoLargo && (
+        <p>
+          Ainda não tem endereço, fotos ou planta? Selecione “Ainda estou escolhendo o terreno” para iniciar a conversa. Para galpões, veja também o <a href="/servicos/galpoes-industriais">guia para planejar um galpão industrial</a>.
+        </p>
+      )}
       <div className="planner-grid">
         <div className="planner-fields">
           <label htmlFor="project-service">
@@ -98,6 +108,7 @@ export default function ProjectPlanner({ city }: { city: string }) {
               <option>Ampliação de uma construção existente</option>
               <option>Substituição ou adaptação de um elemento</option>
               <option>Ainda preciso avaliar as possibilidades</option>
+              {isCampoLargo && <option>{preliminaryStage}</option>}
             </select>
           </label>
           <label htmlFor="project-place">
@@ -125,7 +136,7 @@ export default function ProjectPlanner({ city }: { city: string }) {
               maxLength={600}
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
-              placeholder="Ex.: ampliar a área de trabalho mantendo o acesso de veículos."
+              placeholder={preliminary ? "Ex.: uso do imóvel, área aproximada, acesso para veículos ou carga e prazo desejado." : "Ex.: ampliar a área de trabalho mantendo o acesso de veículos."}
             />
           </label>
           <p className="muted">
@@ -140,10 +151,16 @@ export default function ProjectPlanner({ city }: { city: string }) {
           </p>
           <p>Separe estas informações para a conversa:</p>
           <ol>
-            {topic.questions.map((q) => (
+            {(preliminary ? [
+              "Qual será a finalidade do imóvel ou da operação?",
+              "Qual é a área aproximada de que você precisa?",
+              "Que tipo de veículo ou carga precisa ter acesso?",
+              "Qual é o prazo desejado para iniciar o projeto?",
+            ] : topic.questions).map((q) => (
               <li key={q}>{q}</li>
             ))}
           </ol>
+          {preliminary && <p>Esta é uma conversa inicial, sem orçamento ou visita confirmados.</p>}
           {stage === "Ampliação de uma construção existente" && (
             <p>
               Para ampliação, identifique o que será mantido e compartilhe os
