@@ -40,7 +40,7 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "Cobertura metálica para garagem de condomínio em Curitiba e região: materiais, estrutura, como funciona o orçamento e o atendimento da Alumimec.",
     date: "2026-12-04",
-    image: "/cobertura-garagem-condominio.jpg",
+    image: "/cobertura-garagem-condominio.svg",
     imageAlt:
       "Cobertura metálica sobre vagas de garagem de condomínio, com estrutura em aço — Alumimec, (41) 99631-5885",
     intro:
