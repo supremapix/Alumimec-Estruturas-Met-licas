@@ -12,11 +12,13 @@ const escapeXml = (value: string) =>
 
 const generateSitemap = () => {
   const routes = getAllRoutes();
+  const today = new Date().toISOString().slice(0, 10);
 
   const body = routes
     .map(
       (route) => `  <url>
     <loc>${escapeXml(`${SITE_URL}${route.path}`)}</loc>
+    <lastmod>${today}</lastmod>
     <changefreq>${route.changefreq}</changefreq>
     <priority>${route.priority.toFixed(1)}</priority>
   </url>`,

@@ -2,6 +2,7 @@ import { CONSTRUCTION_BASE, CONSTRUCTIONS, CONSTRUCTION_TITLE, CONSTRUCTION_DESC
 import { COVERAGE_TITLE, COVERAGE_DESCRIPTION } from "./coverage-area";
 import { APPLICATIONS, applicationPath } from "./application-content";
 import { LOCAL_GUIDES } from "./local-guides";
+import { BLOG_POSTS, blogPath } from "./blog-posts";
 import { CITIES, NEIGHBORHOODS, SERVICES } from "./constants";
 import { slugify } from "./lib/slug";
 import { PRIORITY_CITIES } from "./site.config";
@@ -11,7 +12,14 @@ export interface RouteConfig {
   title: string;
   description: string;
   type:
-    "home" | "city" | "neighborhood" | "service" | "application" | "coverage" | "construction";
+    | "home"
+    | "city"
+    | "neighborhood"
+    | "service"
+    | "application"
+    | "coverage"
+    | "construction"
+    | "blog";
   /** Nome oficial do local (para cidade/bairro). */
   name?: string;
   priority: number;
@@ -126,6 +134,25 @@ export const getAllRoutes = (): RouteConfig[] => {
     path: constructionPath(entry.slug), title: constructionTitle(entry.title),
     description: entry.description, type: "construction", priority: 0.7, changefreq: "monthly",
   }));
+  routes.push({
+    path: "/blog",
+    title: "Blog | Alumimec Estruturas Metálicas",
+    description:
+      "Artigos da Alumimec sobre coberturas metálicas, galpões, mezaninos e estruturas em Curitiba e região.",
+    type: "blog",
+    priority: 0.8,
+    changefreq: "weekly",
+  });
+  BLOG_POSTS.forEach((post) =>
+    routes.push({
+      path: blogPath(post.slug),
+      title: `${post.title} | Alumimec`,
+      description: post.description,
+      type: "blog",
+      priority: 0.7,
+      changefreq: "monthly",
+    }),
+  );
   return routes;
 };
 

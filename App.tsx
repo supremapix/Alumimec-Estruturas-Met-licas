@@ -3,6 +3,8 @@ import ApplicationPage from "./pages/ApplicationPage";
 import { ConstructionHub, ConstructionDetail } from "./pages/ConstructionPages";
 import { CONSTRUCTION_BASE } from "./construction-content";
 import CoverageHub from "./pages/CoverageHub";
+import Blog from "./pages/Blog";
+import BlogPost from "./pages/BlogPost";
 import NeighborhoodGuide from "./pages/NeighborhoodGuide";
 import React from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
@@ -56,6 +58,8 @@ const App: React.FC = () => {
             element={<ApplicationPage />}
           />
           <Route path="/atendimento" element={<CoverageHub />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:postSlug" element={<BlogPost />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         <SemanticContactSection />

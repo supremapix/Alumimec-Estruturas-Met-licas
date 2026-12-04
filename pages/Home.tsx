@@ -49,11 +49,11 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow">ALUMIMEC / ESTRUTURAS METÁLICAS</p>
             <h1>
-              Mais espaço.
+              Coberturas metálicas
               <br />
-              Novas possibilidades.
+              e galpões em aço
               <br />
-              <em>Estrutura para realizar.</em>
+              <em>em Curitiba e região.</em>
             </h1>
             <p>
               Galpões, coberturas e soluções em aço para projetos industriais,

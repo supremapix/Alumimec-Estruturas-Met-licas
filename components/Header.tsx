@@ -6,6 +6,7 @@ export const navigation = [
   ["Construções", "/construcoes"],
   ["Galeria", "/#galeria"],
   ["Vídeos", "/#videos"],
+  ["Blog", "/blog"],
   ["Sobre", "/#sobre"],
   ["Região", "/#regiao"],
   ["Dúvidas", "/#faq"],
