@@ -105,7 +105,85 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     related: [
       { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
-      { name: "Cobertura para garagem", url: "/aplicacoes/cobertura-para-garagem" },
+      { name: "Cobertura para estacionamentos", url: "/aplicacoes/cobertura-de-estacionamentos" },
+      { name: "Cobertura para estacionamentos", url: "/aplicacoes/cobertura-de-estacionamentos" },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
+  {
+    slug: "policarbonato-ou-telha-metalica-qual-cobertura-escolher",
+    title:
+      "Policarbonato ou telha metálica: qual cobertura escolher para sua obra",
+    description:
+      "Policarbonato ou telha metálica: compare luz natural, vãos, manutenção e usos — garagem, estacionamento e área de lazer — com a Alumimec em Curitiba e região.",
+    date: "2026-12-05",
+    image: "/policarbonato-x-telha-metalica.svg",
+    imageAlt:
+      "Cobertura metálica dividida entre policarbonato e telha metálica sobre garagem e área de lazer — Alumimec, (41) 99631-5885",
+    intro:
+      "Quem planeja uma cobertura metálica logo se depara com a mesma dúvida: policarbonato ou telha metálica? Os dois materiais aparecem no catálogo da Alumimec — telhas de aço, alumínio e policarbonato — e a escolha certa depende do uso da área, da entrada de luz, do tamanho do vão e do resultado que você espera. Neste artigo, comparamos os dois materiais e mostramos em quais situações cada um funciona melhor, com exemplos de garagem, estacionamento e área de lazer em Curitiba e região.",
+    sections: [
+      {
+        title: "O que muda entre policarbonato e telha metálica",
+        paragraphs: [
+          "A diferença mais visível é a luz: o policarbonato deixa passar luz natural, e a telha metálica fecha a cobertura. Na prática, isso muda o ambiente embaixo da estrutura — com policarbonato, o espaço fica claro durante o dia; com telha metálica, o ambiente fica sombreado. A própria Alumimec destaca a cobertura de policarbonato como uma boa escolha para áreas de lazer, justamente onde a claridade faz diferença.",
+          "A telha metálica é a escolha mais comum para garagens e estacionamentos: cobre grandes vãos, tem boa durabilidade e baixa manutenção. Os vãos livres entre os pilares são planejados para não atrapalhar a manobra dos carros nem o acesso às vagas. Já o alumínio é outra opção de telha metálica do catálogo, e o catálogo original também cita telhas termoacústicas e telha sanduíche — a disponibilidade e a adequação de cada material ao projeto devem ser consultadas com a equipe.",
+        ],
+      },
+      {
+        title: "Quando o policarbonato é a melhor escolha",
+        paragraphs: [
+          "O policarbonato funciona bem em áreas de lazer, varandas e espaços de convivência, onde a luz natural valoriza o ambiente e a cobertura não precisa fechar completamente a claridade. É também uma opção para coberturas sobre áreas de uso diurno, em que passar o dia sob a estrutura com luz natural faz diferença.",
+          "Antes de decidir, vale explicar como a área é usada: se fica aberta ou fechada, como recebe sol e chuva e quais atividades acontecem sob a cobertura. Se conforto térmico ou ruído forem preocupações, esses pontos entram na consulta sobre materiais — a presença de uma telha específica, isoladamente, não comprova o desempenho de todo o ambiente.",
+        ],
+      },
+      {
+        title: "Quando a telha metálica é a melhor escolha",
+        paragraphs: [
+          "A telha metálica é a opção mais indicada para garagens de condomínio e residenciais, estacionamentos e galpões: cobre grandes vãos com poucos apoios, protege os carros e os equipamentos do sol, da chuva e do granizo e pede pouca manutenção. Para o condomínio, a cobertura também organiza o estacionamento: as vagas ficam delimitadas pela estrutura e o pátio ganha uma referência visual.",
+          "Em garagens, o projeto define as medidas, os materiais e a forma de fixação de acordo com o local: tamanho do pátio, número de vagas, inclinação do terreno e sentido do vento e da chuva. A Alumimec trabalha com projeto, fabricação e montagem, com equipe 100% própria e sem terceirização, mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas, com garantia de 5 anos.",
+        ],
+      },
+      {
+        title: "E se a cobertura for uma substituição?",
+        paragraphs: [
+          "Quando já existe uma cobertura no local, a troca de material começa pela avaliação do que está instalado: informe o estado aparente da cobertura atual e se o imóvel permanecerá em uso. Retirada de materiais, proteção provisória e destinação de resíduos devem ter responsabilidades definidas, e as condições dos apoios existentes precisam de avaliação antes de decidir o reaproveitamento.",
+          "Calhas, rufos, arremates e a ligação com construções existentes precisam ser considerados junto com a estrutura, seja qual for o material escolhido. Envie fotos dos encontros com paredes e coberturas vizinhas e peça que o tipo de telha, o acabamento e os componentes incluídos sejam descritos na proposta.",
+        ],
+      },
+      {
+        title: "Como decidir com a Alumimec",
+        paragraphs: [
+          "Não existe um material único certo para todos os casos: o correto é o que atende às medidas, ao uso e às condições daquele local. O primeiro passo é a conversa inicial, com o endereço, fotos do local e as medidas aproximadas da área. Materiais, custos e prazo dependem da avaliação e da proposta, definidos após a visita e a análise do projeto.",
+          "A Alumimec atende Curitiba e os municípios da região metropolitana, em raio de até 80 km da sede, por deslocamento ao local da obra. A sede fica no bairro Afonso Pena, em São José dos Pinhais. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Policarbonato ou telha metálica: qual dura mais?",
+        answer:
+          "A durabilidade depende do material, da instalação e da manutenção, e é definida para cada projeto na avaliação. A telha metálica é conhecida pela boa durabilidade e pela baixa manutenção em garagens e estacionamentos; o policarbonato é escolhido quando a entrada de luz natural é prioridade, como em áreas de lazer. Consulte a equipe sobre a adequação de cada material ao seu caso.",
+      },
+      {
+        question: "A cobertura de policarbonato deixa passar chuva?",
+        answer:
+          "Não: a cobertura de policarbonato protege da chuva como a telha metálica; a diferença é que ela deixa passar luz natural. O que muda é o fechamento da claridade, não a proteção contra a água. Calhas, rufos e arremates precisam ser considerados junto com a estrutura em qualquer dos dois materiais.",
+      },
+      {
+        question: "Posso misturar policarbonato e telha metálica na mesma cobertura?",
+        answer:
+          "A combinação de materiais depende do projeto: é possível prever trechos com policarbonato onde a luz natural interessa e trechos com telha metálica onde o sombreamento é melhor. Informe o uso de cada parte da área na consulta para que a equipe avalie a solução.",
+      },
+      {
+        question: "Como peço um orçamento de cobertura metálica?",
+        answer:
+          "Envie o endereço, fotos do local e as medidas aproximadas da área pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      { name: "Cobertura para garagem de condomínio", url: "/blog/cobertura-para-garagem-de-condominio" },
       { name: "Cobertura para estacionamentos", url: "/aplicacoes/cobertura-de-estacionamentos" },
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
