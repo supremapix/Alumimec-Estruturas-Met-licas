@@ -3,7 +3,7 @@ import { useParams } from "react-router-dom";
 import EnhancedSEO from "../components/EnhancedSEO";
 import NotFound from "./NotFound";
 import {
-  COMMERCIAL_REFERRAL_URL, CONSTRUCTIONS, CONSTRUCTION_BASE, CONSTRUCTION_GROUPS,
+  COMMERCIAL_WHATSAPP, CONSTRUCTIONS, CONSTRUCTION_BASE, CONSTRUCTION_GROUPS,
   CONSTRUCTION_TITLE, CONSTRUCTION_DESCRIPTION, constructionImage, constructionMedia,
   constructionPath, constructionTitle, type GroupKey,
 } from "../construction-content";
@@ -14,8 +14,8 @@ const hubCrumb = { name: CONSTRUCTION_TITLE, url: CONSTRUCTION_BASE };
 
 function QuoteLink() {
   return (
-    <a className="button" href={COMMERCIAL_REFERRAL_URL} target="_blank" rel="noopener noreferrer">
-      Consultar obra no site da Engeum ↗
+    <a className="button" href={COMMERCIAL_WHATSAPP} target="_blank" rel="noopener noreferrer">
+      Consultar obra pelo WhatsApp ↗
     </a>
   );
 }
