@@ -14,9 +14,9 @@ const hubCrumb = { name: CONSTRUCTION_TITLE, url: CONSTRUCTION_BASE };
 
 function QuoteLink() {
   return (
-    <a className="button" href={COMMERCIAL_WHATSAPP} target="_blank" rel="noopener noreferrer">
+    <div><a className="button" href={COMMERCIAL_WHATSAPP} target="_blank" rel="noopener noreferrer">
       Consultar obra pelo WhatsApp ↗
-    </a>
+    </a><p data-engeum-duvidas className="mt-3 text-sm leading-relaxed">Dúvidas? <a href="https://engeumengenharia.com.br/" target="_blank" rel="noopener noreferrer" style={{textDecoration:"underline"}}>Site oficial da Engeum</a> · <a href="mailto:contato@engeumengenharia.com.br" style={{textDecoration:"underline",overflowWrap:"anywhere"}}>contato@engeumengenharia.com.br</a></p></div>
   );
 }
 
