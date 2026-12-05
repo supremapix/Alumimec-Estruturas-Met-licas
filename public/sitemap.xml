@@ -932,7 +932,7 @@
   </url>
   <url>
     <loc>https://www.alumimec.com.br/servicos/coberturas-metalicas</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1280,9 +1280,15 @@
   </url>
   <url>
     <loc>https://www.alumimec.com.br/blog</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.alumimec.com.br/blog/policarbonato-ou-telha-metalica-qual-cobertura-escolher</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.alumimec.com.br/blog/cobertura-para-garagem-de-condominio</loc>
