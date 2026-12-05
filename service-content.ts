@@ -49,8 +49,16 @@ export const SERVICE_GUIDES: ServiceGuide[] = [
   {
     id: 2,
     intro:
-      "Coberturas metálicas aparecem no catálogo da Alumimec para comércios, quadras e residências. A escolha envolve o uso da área, a solução estrutural e o conjunto da cobertura — não apenas o tipo de telha.",
+      "Coberturas metálicas em Curitiba e região: telhas de aço, alumínio e policarbonato para garagens, estacionamentos, galpões e áreas de lazer. A Alumimec trabalha com projeto, fabricação e montagem, com equipe 100% própria e sem terceirização — são mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas, com garantia de 5 anos. A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e nos municípios da região metropolitana em raio de até 80 km.",
     sections: [
+      [
+        "Telha de aço, alumínio ou policarbonato: o que muda na prática",
+        "A Alumimec trabalha com coberturas em telhas de aço, alumínio e policarbonato, e os materiais são definidos conforme o projeto. A telha metálica é a escolha mais comum para garagens e estacionamentos: cobre grandes vãos, tem boa durabilidade e baixa manutenção. O policarbonato deixa passar luz natural e é uma opção para áreas de lazer e espaços onde a claridade faz diferença — a própria Alumimec destaca a cobertura de policarbonato como uma boa escolha para áreas de lazer. O catálogo original também cita telhas termoacústicas e telha sanduíche: consulte a equipe sobre os materiais disponíveis e a adequação ao seu projeto. Não existe um material único certo para todos os casos: o correto é o que atende às medidas, ao uso e às condições daquele local.",
+      ],
+      [
+        "Onde a cobertura metálica é usada",
+        "As coberturas metálicas da Alumimec aparecem no catálogo para comércios, quadras e residências, e nas aplicações de cobertura para garagem, cobertura de estacionamentos, cobertura para galpão industrial e cobertura para áreas de lazer. Em condomínios, a cobertura organiza as vagas e protege os carros do sol, da chuva e do granizo, sem fechar o ambiente. Em galpões e comércios, a cobertura faz parte do conjunto da estrutura, com vãos planejados para o uso da área. Em áreas de lazer, a escolha do material pesa mais: é onde a entrada de luz natural e o conforto sob a cobertura fazem diferença no dia a dia.",
+      ],
       [
         "Proteção e conforto começam pelas necessidades",
         "Explique se a área será aberta ou fechada, como recebe sol e chuva e quais atividades acontecem sob a cobertura. Se conforto térmico ou ruído forem preocupações, leve esses pontos à consulta sobre materiais. A presença de uma telha específica, isoladamente, não comprova o desempenho de todo o ambiente.",
@@ -63,8 +71,16 @@ export const SERVICE_GUIDES: ServiceGuide[] = [
         "Substituição de cobertura existente",
         "Informe o estado aparente da cobertura atual e se o imóvel permanecerá em uso. Retirada de materiais, proteção provisória e destinação de resíduos devem ter responsabilidades definidas. As condições dos apoios existentes precisam de avaliação antes de decidir o reaproveitamento.",
       ],
+      [
+        "Atendimento em Curitiba, São José dos Pinhais e região metropolitana",
+        "A sede da Alumimec fica na R. Dep. Arnaldo Faivro Busato, 168, no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra. Para consultar a disponibilidade para o seu endereço — em Curitiba, São José dos Pinhais, Colombo, Pinhais, Araucária, Fazenda Rio Grande, Campo Largo ou outros municípios da região metropolitana em raio de até 80 km — basta enviar o endereço e as características do local: a equipe avalia o projeto, o acesso e o agendamento. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+      ],
     ],
     questions: [
+      [
+        "Qual cobertura é melhor: policarbonato ou telha metálica?",
+        "Depende do uso da área. O policarbonato deixa passar luz natural e é uma boa opção para áreas de lazer e espaços onde a claridade faz diferença. A telha metálica é a escolha mais comum para garagens e estacionamentos, porque cobre grandes vãos, tem boa durabilidade e baixa manutenção. A definição acontece na avaliação do projeto, considerando o tamanho da cobertura, a incidência de sol e chuva e o resultado esperado.",
+      ],
       [
         "A Alumimec trabalha com cobertura termoacústica?",
         "O catálogo original cita telhas termoacústicas e telha sanduíche. Consulte a equipe sobre materiais disponíveis e adequação ao seu projeto; não há desempenho ou composição padrão garantidos nesta página.",
@@ -77,12 +93,22 @@ export const SERVICE_GUIDES: ServiceGuide[] = [
         "É possível aproveitar a estrutura atual?",
         "Isso depende da avaliação dos apoios, das peças e da nova solução. Fotos ajudam a iniciar a conversa, mas não substituem a análise necessária.",
       ],
+      [
+        "A cobertura metálica serve para garagem de condomínio?",
+        "Sim. A cobertura para garagem de condomínio é um dos usos mais comuns: os vãos livres entre os pilares são planejados para não atrapalhar a manobra dos carros nem o acesso às vagas, e a estrutura protege as vagas do sol, da chuva e do granizo. Veja o artigo do blog sobre cobertura para garagem de condomínio para entender como funciona o projeto e o orçamento.",
+      ],
+      [
+        "Quais regiões a Alumimec atende com coberturas metálicas?",
+        "Curitiba e os municípios da região metropolitana, em raio de até 80 km da sede, por deslocamento ao local da obra. Envie o endereço e as características do local para consultar a disponibilidade, o acesso e o agendamento.",
+      ],
     ],
     checklist: [
       "Uso da área e dimensões aproximadas",
       "Fotos de paredes, apoios e cobertura existente",
       "Necessidades de ventilação, iluminação e conforto",
       "Calhas, rufos e retirada a incluir na consulta",
+      "Endereço completo e acesso ao local da obra",
+      "Restrições de condomínio, quando houver",
     ],
   },
   {
