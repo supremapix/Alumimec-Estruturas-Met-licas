@@ -187,7 +187,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Cobertura para estacionamentos", url: "/aplicacoes/cobertura-de-estacionamentos" },
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
-  },,
+  },
   {
     slug: "estrutura-metalica-ou-alvenaria-qual-vale-mais-a-pena",
     title:
