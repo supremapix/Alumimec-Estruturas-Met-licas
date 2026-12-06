@@ -105,7 +105,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     related: [
       { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
-      { name: "Cobertura para estacionamentos", url: "/aplicacoes/cobertura-de-estacionamentos" },
+      { name: "Policarbonato ou telha metálica", url: "/blog/policarbonato-ou-telha-metalica-qual-cobertura-escolher" },
       { name: "Cobertura para estacionamentos", url: "/aplicacoes/cobertura-de-estacionamentos" },
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
@@ -185,6 +185,84 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
       { name: "Cobertura para garagem de condomínio", url: "/blog/cobertura-para-garagem-de-condominio" },
       { name: "Cobertura para estacionamentos", url: "/aplicacoes/cobertura-de-estacionamentos" },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },,
+  {
+    slug: "estrutura-metalica-ou-alvenaria-qual-vale-mais-a-pena",
+    title:
+      "Estrutura metálica ou alvenaria: qual vale mais a pena para a sua obra",
+    description:
+      "Estrutura metálica ou alvenaria: compare vãos, montagem, usos e o que entra no custo — com a Alumimec em Curitiba e região metropolitana.",
+    date: "2026-12-06",
+    image: "/estrutura-metalica-x-alvenaria.svg",
+    imageAlt:
+      "Obra com estrutura metálica em aço ao lado de obra em alvenaria de tijolos — Alumimec, (41) 99631-5885",
+    intro:
+      "Quem planeja construir um galpão, ampliar a casa ou cobrir uma área logo se depara com a mesma dúvida: estrutura metálica ou alvenaria? As duas formas de construir atendem a obras em Curitiba e região, mas funcionam de jeitos diferentes — no projeto, na execução, nos vãos que permitem e no que entra no custo. Neste artigo, comparamos as duas opções e mostramos em quais situações cada uma funciona melhor, com exemplos de galpões, coberturas, mezaninos e estruturas residenciais.",
+    sections: [
+      {
+        title: "O que muda entre estrutura metálica e alvenaria",
+        paragraphs: [
+          "Na estrutura metálica, o esqueleto da obra é formado por pilares e vigas em aço, fabricados sob medida e montados no local. Os vãos livres entre os pilares podem ser grandes, sem apoios intermediários, o que deixa o espaço interno mais livre para máquinas, estoque, veículos ou circulação. Na alvenaria, as paredes são levantadas com tijolos ou blocos e concreto, e a estrutura vai sendo construída no próprio canteiro, etapa por etapa.",
+          "A Alumimec trabalha com projeto, fabricação e montagem de estruturas metálicas, com equipe 100% própria e sem terceirização. São mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas, com garantia de 5 anos. A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e nos municípios da região metropolitana em raio de até 80 km.",
+        ],
+      },
+      {
+        title: "Quando a estrutura metálica é a melhor escolha",
+        paragraphs: [
+          "A estrutura metálica é a opção mais indicada para galpões industriais e comerciais, coberturas, mezaninos, escadas e portões: cobre grandes vãos com poucos apoios, organiza o espaço interno e atende obras em que a área livre faz diferença — um galpão de estoque, uma garagem de condomínio, um mezanino para ampliar a área útil ou uma cobertura de estacionamento.",
+          "O processo também é diferente: depois do projeto, as peças são fabricadas e a montagem acontece no local, com a equipe própria da Alumimec. Para quem precisa ampliar uma construção existente, o aço permite criar mezaninos e coberturas sobre estruturas já em uso, desde que os apoios existentes sejam avaliados antes de decidir o reaproveitamento.",
+        ],
+      },
+      {
+        title: "Quando a alvenaria faz mais sentido",
+        paragraphs: [
+          "A alvenaria continua sendo a forma mais comum de levantar as paredes de uma casa: quartos, banheiros e áreas de convivência pedem fechamento, privacidade e acabamento que o tijolo resolve bem. Nesses casos, a escolha não precisa ser uma ou outra: a Alumimec atende estruturas residenciais que combinam as duas coisas — coberturas, pergolados e escadas em aço sobre uma construção em alvenaria.",
+          "Em obras residenciais, o aço aparece onde o vão livre ou a leveza da estrutura fazem diferença: uma cobertura sobre a garagem, um pergolado na área de lazer, uma escada metálica interna. O projeto define o que é aço e o que é alvenaria em cada parte da obra, de acordo com o uso, as medidas e as condições do local.",
+        ],
+      },
+      {
+        title: "E o custo? O que entra na comparação",
+        paragraphs: [
+          "Não dá para dizer que uma opção é sempre mais barata que a outra sem olhar o projeto: o custo depende das medidas, dos materiais, do acesso ao local, da logística e do acabamento. Por isso a comparação certa não é pelo preço por metro quadrado isolado, e sim pelo escopo completo — projeto, fabricação, montagem, telhas, calhas e rufos, arremates e o que está incluído na proposta.",
+          "Na conversa inicial, vale pedir que a proposta descreva o escopo com clareza: quais peças e materiais entram, como fica a ligação com as construções existentes e quais componentes estão incluídos. Materiais, custos e prazo dependem da avaliação e da proposta, definidos após a visita e a análise do projeto.",
+        ],
+      },
+      {
+        title: "Como decidir com a Alumimec",
+        paragraphs: [
+          "Não existe uma resposta única para todas as obras: o correto é o que atende às medidas, ao uso e às condições daquele local. O primeiro passo é a conversa inicial, com o endereço, fotos do local e as medidas aproximadas da área. A equipe avalia o projeto, o acesso e o agendamento e apresenta a proposta com o escopo do trabalho.",
+          "A Alumimec atende Curitiba e os municípios da região metropolitana, em raio de até 80 km da sede, por deslocamento ao local da obra. A sede fica no bairro Afonso Pena, em São José dos Pinhais. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Estrutura metálica é mais barata que alvenaria?",
+        answer:
+          "Depende do projeto: o custo é definido pelas medidas, pelos materiais, pelo acesso ao local e pelo escopo completo da obra. A comparação correta é entre propostas com o mesmo escopo — projeto, fabricação, montagem, telhas, calhas e acabamento. Envie o endereço, fotos e as medidas aproximadas para receber a proposta da Alumimec.",
+      },
+      {
+        question: "A estrutura metálica precisa de manutenção?",
+        answer:
+          "Como qualquer estrutura, a metálica precisa de cuidados ao longo do uso, e a manutenção depende do material, da instalação e das condições do local. A Alumimec oferece garantia de 5 anos, com equipe 100% própria. Consulte a equipe sobre os cuidados recomendados para o seu caso.",
+      },
+      {
+        question: "Posso combinar estrutura metálica com alvenaria na mesma obra?",
+        answer:
+          "Sim: é comum combinar as duas, com a alvenaria nas paredes e o aço na cobertura, no mezanino, no pergolado ou na escada. O projeto define o que é aço e o que é alvenaria em cada parte da obra, conforme o uso e as condições do local.",
+      },
+      {
+        question: "Como peço um orçamento de estrutura metálica?",
+        answer:
+          "Envie o endereço, fotos do local e as medidas aproximadas da área pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Galpões Industriais", url: "/servicos/galpoes-industriais" },
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      { name: "Cobertura para garagem de condomínio", url: "/blog/cobertura-para-garagem-de-condominio" },
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
