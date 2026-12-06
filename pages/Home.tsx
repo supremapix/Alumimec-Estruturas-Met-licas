@@ -160,6 +160,21 @@ export default function Home() {
               equipe confirma a viabilidade de atendimento e as condições da
               proposta.
             </p>
+            <div className="rating">
+              <p className="stars" aria-label="Avaliação 5 de 5 no Google">
+                ★★★★★
+              </p>
+              <p>
+                <strong>5,0 de 5 no Google</strong> — 13 avaliações
+              </p>
+              <blockquote>
+                “A equipe da Alumimec foi pontual, atenciosa e muito
+                profissional.”
+              </blockquote>
+              <p>
+                <small>Avaliação de cliente no Google.</small>
+              </p>
+            </div>
             <a className="text-link" href="#contato">
               Conheça nossos canais de contato ↗
             </a>
