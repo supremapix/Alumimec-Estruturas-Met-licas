@@ -327,6 +327,26 @@ p + p {
   background: var(--ink);
   color: white;
 }
+.about .rating {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid #3a4a45;
+}
+.about .rating .stars {
+  color: #f2c94c;
+  font-size: 1.4rem;
+  letter-spacing: 0.2em;
+  margin-bottom: 6px;
+}
+.about .rating blockquote {
+  margin: 14px 0 6px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #eef3ee;
+}
+.about .rating small {
+  color: #d7dfd9;
+}
 .split {
   display: grid;
   grid-template-columns: 1fr 1fr;
