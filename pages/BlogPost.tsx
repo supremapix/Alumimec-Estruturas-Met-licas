@@ -57,10 +57,7 @@ export default function BlogPost() {
                 height="533"
                 alt={post.imageAlt}
               />
-              <figcaption className="muted">
-                Cobertura metálica para garagem de condomínio — Alumimec,
-                (41) 99631-5885.
-              </figcaption>
+              <figcaption className="muted">{post.imageAlt}</figcaption>
             </figure>
           </div>
         </section>
