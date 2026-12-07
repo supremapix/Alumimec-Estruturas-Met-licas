@@ -266,4 +266,81 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "mezanino-metalico-em-curitiba-ampliar-area-util",
+    title:
+      "Mezanino metálico em Curitiba: amplie a área útil sem alvenaria",
+    description:
+      "Mezanino metálico em Curitiba e região: quando vale a pena, como funciona o projeto, escada e guarda-corpo, e o atendimento da Alumimec.",
+    date: "2026-12-07",
+    image: "/mezanino-metalico-curitiba.svg",
+    imageAlt:
+      "Mezanino metálico em aço dentro de galpão, com escada e guarda-corpo — Alumimec, (41) 99631-5885",
+    intro:
+      "Quando o galpão, a loja ou o escritório fica pequeno, a primeira ideia costuma ser mudar de endereço ou levantar paredes. O mezanino metálico é outra saída: uma estrutura em aço que cria um piso intermediário dentro do pé-direito que já existe, ampliando a área útil sem obra de alvenaria e sem ampliar o terreno. Neste artigo, explicamos o que é o mezanino metálico, quando ele vale a pena e como a Alumimec conduz o projeto em Curitiba e região.",
+    sections: [
+      {
+        title: "O que é um mezanino metálico",
+        paragraphs: [
+          "O mezanino é um piso intermediário em aço, sustentado por pilares e vigas, que aproveita a altura livre do imóvel para criar uma nova área de uso: estoque, escritório, área administrativa, arquivo ou produção leve. Ele não é um andar completo nem uma laje de concreto: é uma estrutura metálica projetada para aquele vão, com piso, escada de acesso e guarda-corpo.",
+          "A Alumimec trabalha com projeto, fabricação e montagem de mezaninos metálicos, com equipe 100% própria e sem terceirização. São mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas, com garantia de 5 anos. A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e nos municípios da região metropolitana em raio de até 80 km.",
+        ],
+      },
+      {
+        title: "Quando o mezanino vale a pena",
+        paragraphs: [
+          "O mezanino faz sentido quando o imóvel tem pé-direito suficiente e a necessidade é de área, não de um novo endereço: um galpão que precisa de mais estoque, uma loja que quer um escritório no piso superior, uma indústria que precisa separar a área administrativa da produção. Antes de decidir, vale medir a altura livre e descrever o uso pretendido de cada nível, porque o aproveitamento depende do espaço real — e não da área que se imagina ter.",
+          "Também é preciso considerar o que já existe no local: instalações elétricas, iluminação, ventilação, portas e circulação no pavimento inferior. O mezanino ocupa área embaixo e em cima, e a escada precisa de espaço próprio. Tudo isso entra no estudo do projeto, que define as medidas, os materiais e a forma de fixação de acordo com o imóvel.",
+        ],
+      },
+      {
+        title: "Escada, guarda-corpo e acesso",
+        paragraphs: [
+          "Nenhum mezanino funciona sem acesso bem resolvido: a escada metálica, o guarda-corpo e o piso do nível superior fazem parte do mesmo escopo e precisam ser compatibilizados com a edificação existente. A posição da escada interfere na organização do pavimento inferior, e o guarda-corpo precisa proteger todo o perímetro do piso elevado.",
+          "Por isso, a conversa inicial já deve incluir fotos dos acessos, das portas e da circulação, além das medidas aproximadas do espaço. Vãos, cargas, apoios e segurança dependem de projeto e avaliação profissional — nenhum dimensionamento deste artigo autoriza a execução.",
+        ],
+      },
+      {
+        title: "Como funciona o projeto com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: o cliente envia o endereço, fotos do local e os dados disponíveis — medidas aproximadas, altura do pé-direito, uso atual e uso pretendido de cada nível. A partir daí, a equipe avalia o projeto, o acesso ao local e o agendamento. Materiais, custos e prazo dependem da avaliação e da proposta, definidos após a visita e a análise do projeto.",
+          "A Alumimec também executa escadas industriais e portões, além de galpões, coberturas e estruturas residenciais — serviços que podem compor o mesmo estudo quando a obra envolve outras partes do imóvel. O escopo de cada serviço é confirmado caso a caso, na proposta.",
+        ],
+      },
+      {
+        title: "Atendimento em Curitiba e região",
+        paragraphs: [
+          "A Alumimec atende Curitiba e os municípios da região metropolitana, em raio de até 80 km da sede, por deslocamento ao local da obra. Para consultar a disponibilidade para o seu imóvel, basta enviar o endereço e as características do local: a equipe avalia o projeto, o acesso e o agendamento. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. O atendimento é de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "O mezanino metálico precisa de projeto?",
+        answer:
+          "Sim. O projeto define as medidas, os materiais, os apoios e a forma de fixação do mezanino de acordo com o imóvel. A necessidade de projeto e aprovação faz parte do atendimento: a Alumimec trabalha com projeto, fabricação e montagem, e avalia cada caso antes de apresentar a proposta.",
+      },
+      {
+        question: "Dá para instalar o mezanino sem parar a operação do galpão?",
+        answer:
+          "Depende das condições do local e do escopo da obra, e é avaliado na visita e na análise do projeto. Informe se o imóvel continuará funcionando durante a montagem para que a possibilidade de separar as atividades seja avaliada pela equipe.",
+      },
+      {
+        question: "Qual é a garantia do mezanino metálico?",
+        answer:
+          "A Alumimec oferece garantia de 5 anos, com equipe 100% própria e sem terceirização.",
+      },
+      {
+        question: "Como peço um orçamento de mezanino metálico?",
+        answer:
+          "Envie o endereço, fotos do local, as medidas aproximadas e o uso pretendido de cada nível pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Mezaninos Metálicos", url: "/servicos/mezaninos-metalicos" },
+      { name: "Escadas Industriais", url: "/servicos/escadas-industriais" },
+      { name: "Estrutura metálica ou alvenaria", url: "/blog/estrutura-metalica-ou-alvenaria-qual-vale-mais-a-pena" },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
