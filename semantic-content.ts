@@ -113,7 +113,9 @@ export function getSemanticContent(pathname: string): SemanticSection | null {
         ? "Estruturas metálicas com uma proposta que faça sentido para sua obra"
         : route.type === "coverage"
           ? "Encontre o endereço da obra e organize o próximo passo"
-          : `Seu projeto em ${location}: converse com a Alumimec`;
+          : route.type === "blog"
+            ? "Gostou do artigo? Converse com a Alumimec sobre o seu projeto"
+            : `Seu projeto em ${location}: converse com a Alumimec`;
   const intro = service
     ? `Está pesquisando ${service.title.toLowerCase()} em Curitiba e região? A Alumimec trabalha com projeto, fabricação e montagem. Use os pontos abaixo para explicar sua necessidade e solicitar uma proposta com materiais, etapas e condições definidos para o imóvel.`
     : application
