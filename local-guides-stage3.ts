@@ -473,6 +473,39 @@ const drafts: Draft[] = [
       ],
     ],
   },
+  {
+    name: "Cidade Industrial de Curitiba",
+    city: "Curitiba",
+    slug: "cidade-industrial-de-curitiba",
+    topic: "Galpão industrial na Cidade Industrial de Curitiba: planeje a ampliação",
+    description:
+      "Planeje um galpão metálico na Cidade Industrial de Curitiba: uso do terreno, acessos, instalações e as informações para consultar a Alumimec.",
+    service: 0,
+    sections: [
+      [
+        "Descreva o uso do galpão antes das medidas",
+        "Explique o que o galpão vai abrigar — produção, estoque, expedição ou uma combinação — e como as atividades se distribuem no terreno. Informe se haverá circulação de veículos pesados, docas ou áreas de manobra, e o que precisa ficar livre ao redor da construção. O objetivo é definir o uso antes de discutir o formato da estrutura; medidas aproximadas ajudam na conversa inicial, mas não determinam apoios, vãos ou capacidade.",
+      ],
+      [
+        "Inclua acessos e instalações no estudo",
+        "Fotografe as entradas do terreno, as vias de acesso e as instalações existentes, incluindo energia, água e escoamento. Galpões industriais dependem de acesso para transporte e montagem, e as instalações precisam ser compatibilizadas com a nova estrutura. Leve essas necessidades para os responsáveis pelos respectivos projetos; não se presume uma característica predominante da Cidade Industrial de Curitiba nem se afirma uma obra realizada no bairro.",
+      ],
+      [
+        "Compare propostas com o mesmo escopo",
+        "Envie a finalidade de cada área do galpão e os equipamentos previstos, sem estimar cargas por conta própria. Esclareça o que está incluído em projeto, fabricação, montagem, telhas, calhas e acabamento. Avise se o imóvel continuará funcionando para que a possibilidade de separar as atividades seja avaliada. A comparação correta é entre propostas com o mesmo escopo.",
+      ],
+    ],
+    faq: [
+      [
+        "Uma foto do terreno define o tamanho possível do galpão?",
+        "Não. A foto ajuda a explicar a ideia, mas geometria, apoios, uso e instalações dependem de levantamento e projeto profissional.",
+      ],
+      [
+        "A Alumimec atende a Cidade Industrial de Curitiba?",
+        "Sim, por deslocamento ao local da obra, a partir da sede em São José dos Pinhais. Envie o endereço com CEP, fotos e as medidas aproximadas para que projeto, acesso e agendamento sejam avaliados. Não há outra filial declarada.",
+      ],
+    ],
+  },
 ];
 export const STAGE_THREE_GUIDES: LocalGuide[] = drafts.map((d) => {
   const m = territory.municipalities.find((m) => m.city === d.city)!;
