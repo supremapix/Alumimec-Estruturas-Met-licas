@@ -506,6 +506,39 @@ const drafts: Draft[] = [
       ],
     ],
   },
+  {
+    name: "Centro",
+    city: "Curitiba",
+    slug: "centro",
+    topic: "Cobertura metálica no Centro de Curitiba: estacionamento e área comercial",
+    description:
+      "Planeje uma cobertura metálica no Centro de Curitiba: uso do espaço, acesso para montagem, circulação e as informações para consultar a Alumimec.",
+    service: 1,
+    sections: [
+      [
+        "Descreva o uso da área coberta",
+        "Explique o que a cobertura vai proteger no Centro — vagas de estacionamento, área de carga, pátio de um imóvel comercial ou espaço de permanência — e como o local funciona hoje. Informe se há circulação de pedestres junto aos veículos e quais acessos precisam continuar livres. O objetivo é definir o uso antes de discutir o formato da estrutura; medidas aproximadas ajudam na conversa inicial, mas não determinam apoios, vãos ou quantidade de vagas.",
+      ],
+      [
+        "Inclua o acesso para a montagem no estudo",
+        "Fotografe as entradas do imóvel, a largura dos acessos e o entorno imediato da área a cobrir. Coberturas metálicas dependem de acesso para transporte das peças e montagem, e isso precisa ser avaliado junto com o projeto, sem presumir condições do local. Indique também instalações existentes, como energia, iluminação e escoamento de água, que devem ser compatibilizadas com a nova cobertura.",
+      ],
+      [
+        "Compare propostas com o mesmo escopo",
+        "Esclareça o que está incluído em projeto, fabricação, montagem, telhas, calhas, rufos e acabamento, e se o imóvel continuará funcionando durante a obra, para que a possibilidade de separar as atividades seja avaliada. Se o imóvel for compartilhado, identifique quem aprova a proposta. A comparação correta é entre propostas com o mesmo escopo — sem promessa de prazo ou de resultado que não esteja na proposta.",
+      ],
+    ],
+    faq: [
+      [
+        "A cobertura determina o número de vagas do estacionamento?",
+        "Não sozinha. Geometria do terreno, circulação, acessos e condições do imóvel precisam ser avaliados em conjunto no projeto.",
+      ],
+      [
+        "A Alumimec atende o Centro de Curitiba?",
+        "Sim, por deslocamento ao local da obra, a partir da sede em São José dos Pinhais. Envie o endereço com CEP, fotos e as medidas aproximadas para que projeto, acesso e agendamento sejam avaliados. Não há outra filial declarada.",
+      ],
+    ],
+  },
 ];
 export const STAGE_THREE_GUIDES: LocalGuide[] = drafts.map((d) => {
   const m = territory.municipalities.find((m) => m.city === d.city)!;
