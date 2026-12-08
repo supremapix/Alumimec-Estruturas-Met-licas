@@ -343,4 +343,81 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "telha-sanduiche-termoacustica-em-curitiba-quando-usar",
+    title:
+      "Telha sanduíche termoacústica em Curitiba: quando ela vale a pena",
+    description:
+      "Telha sanduíche termoacústica em Curitiba e região: como funciona o isolamento, onde ela faz diferença e como a Alumimec avalia a cobertura do seu galpão.",
+    date: "2026-12-08",
+    image: "/telha-sanduiche-termoacustica.svg",
+    imageAlt:
+      "Telha sanduíche termoacústica sobre estrutura metálica de galpão em Curitiba — Alumimec, (41) 99631-5885",
+    intro:
+      "Quem já trabalhou embaixo de uma telha metálica comum em dia de sol forte ou de chuva pesada conhece o problema: o ambiente esquenta rápido e o barulho da chuva domina o galpão. A telha sanduíche termoacústica foi criada para atacar exatamente esses dois pontos, unindo duas chapas metálicas com um núcleo isolante entre elas. Neste artigo, explicamos como ela funciona, em quais situações ela faz diferença e como a Alumimec avalia se ela é a escolha certa para a cobertura em Curitiba e região.",
+    sections: [
+      {
+        title: "O que é a telha sanduíche termoacústica",
+        paragraphs: [
+          "A telha sanduíche é formada por duas chapas metálicas — uma externa, exposta ao tempo, e uma interna, voltada para o ambiente — com um núcleo isolante prensado entre elas. É esse núcleo que dá o nome à telha e que a diferencia da telha metálica simples, que é uma chapa única. A Alumimec trabalha com coberturas em telhas de aço, alumínio e policarbonato, e a telha sanduíche/termoacústica entra como opção quando o conforto do ambiente coberto é parte do objetivo da obra.",
+          "O resultado prático é uma cobertura que troca menos calor com o exterior e amortece o som da chuva em comparação com a chapa simples. Isso não significa que o ambiente vire climatizado por si só: ventilação, pé-direito, fechamentos laterais e o uso do espaço continuam influenciando a temperatura e o ruído internos. A telha sanduíche é uma peça do conjunto, não uma promessa isolada.",
+        ],
+      },
+      {
+        title: "Quando a telha sanduíche faz diferença",
+        paragraphs: [
+          "Ela costuma fazer mais diferença em galpões, coberturas comerciais e áreas onde pessoas trabalham ou permanecem por longos períodos: produção, estoque com equipe, oficina, área de expedição ou um espaço de atendimento. Nesses casos, reduzir o calor que entra pelo telhado e o ruído da chuva melhora o uso diário do ambiente — e é justamente no telhado que grande parte do calor do sol entra numa construção de cobertura metálica.",
+          "Já numa cobertura de garagem, estacionamento ou área apenas de passagem, onde ninguém permanece, o isolamento tende a agregar menos: a telha metálica simples ou o policarbonato — que a Alumimec destaca como boa escolha para áreas de lazer, por deixar passar luz natural — podem atender melhor ao objetivo. A decisão depende do uso do espaço coberto, e não de uma regra única para todas as obras.",
+        ],
+      },
+      {
+        title: "O que avaliar antes de escolher",
+        paragraphs: [
+          "Antes de definir a telha, vale descrever o que acontece embaixo da cobertura: quantas pessoas trabalham ali, por quanto tempo, se há equipamentos que geram calor, se o ambiente tem ventilação e como é o fechamento lateral. Também importa o estado da estrutura existente quando a ideia é substituir uma cobertura antiga: apoios, vãos e inclinação precisam ser compatíveis com a nova telha, e isso só se confirma na avaliação do local.",
+          "Outro ponto é o escoamento: calhas, rufos e o encontro da cobertura com paredes e outras telhas fazem parte do mesmo estudo. Uma cobertura bem isolada, mas com calha subdimensionada ou encontro mal resolvido, continua dando problema em dia de chuva forte. Por isso o projeto define medidas, materiais e forma de fixação de acordo com o local, e não apenas o tipo de telha.",
+        ],
+      },
+      {
+        title: "Como funciona o projeto com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: o cliente envia o endereço, fotos do local e os dados disponíveis — medidas aproximadas da área, uso do espaço, tipo de cobertura atual, se houver, e o que incomoda hoje, calor, ruído ou os dois. A partir daí, a equipe avalia o projeto, o acesso ao local e o agendamento. Materiais, custos e prazo dependem da avaliação e da proposta, definidos após a visita e a análise do projeto.",
+          "A Alumimec trabalha com projeto, fabricação e montagem de coberturas metálicas, com equipe 100% própria e sem terceirização. São mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas, com garantia de 5 anos. A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra.",
+        ],
+      },
+      {
+        title: "Atendimento em Curitiba e região",
+        paragraphs: [
+          "A Alumimec atende Curitiba e os municípios da região metropolitana, em raio de até 80 km da sede, por deslocamento ao local da obra. Para consultar a disponibilidade para o seu galpão ou cobertura, basta enviar o endereço e as características do local: a equipe avalia o projeto, o acesso e o agendamento. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. O atendimento é de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "A telha sanduíche elimina o calor do galpão?",
+        answer:
+          "Não sozinha. Ela reduz a troca de calor pelo telhado em comparação com a telha metálica simples, mas ventilação, pé-direito, fechamentos laterais e o uso do espaço também influenciam a temperatura interna. O resultado depende do conjunto, avaliado no projeto.",
+      },
+      {
+        question: "A telha sanduíche serve para cobertura de garagem?",
+        answer:
+          "Pode ser usada, mas em garagens e estacionamentos, onde ninguém permanece, o isolamento tende a agregar menos. Nesses casos, a telha metálica simples ou o policarbonato podem atender melhor ao objetivo. A escolha depende do uso do espaço coberto.",
+      },
+      {
+        question: "Dá para trocar a telha atual pela sanduíche na mesma estrutura?",
+        answer:
+          "Depende das condições da estrutura existente — apoios, vãos e inclinação precisam ser compatíveis com a nova telha. Isso é verificado na avaliação do local, antes da proposta.",
+      },
+      {
+        question: "Como peço um orçamento de cobertura com telha sanduíche?",
+        answer:
+          "Envie o endereço, fotos do local, as medidas aproximadas e o uso do espaço pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      { name: "Policarbonato ou telha metálica", url: "/blog/policarbonato-ou-telha-metalica-qual-cobertura-escolher" },
+      { name: "Cobertura para estacionamentos", url: "/aplicacoes/cobertura-de-estacionamentos" },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
