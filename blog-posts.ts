@@ -420,4 +420,81 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "cobertura-para-estacionamento-de-empresa-em-curitiba",
+    title:
+      "Cobertura para estacionamento de empresa em Curitiba: como planejar",
+    description:
+      "Cobertura para estacionamento de empresa em Curitiba e região: o que avaliar em vagas, circulação, estrutura, telha e escoamento antes de pedir o orçamento à Alumimec.",
+    date: "2026-12-09",
+    image: "/cobertura-estacionamento-empresa-curitiba.svg",
+    imageAlt:
+      "Cobertura para estacionamento de empresa em Curitiba com estrutura metálica sobre as vagas — Alumimec, (41) 99631-5885",
+    intro:
+      "Sol forte, chuva e granizo castigam os veículos que ficam o dia inteiro no estacionamento da empresa — dos carros da equipe e dos clientes à frota de trabalho. Uma cobertura metálica sobre as vagas protege esse patrimônio e melhora a experiência de quem chega, mas o resultado depende do planejamento: posição dos pilares, circulação, tipo de telha e escoamento da água precisam ser pensados juntos. Neste artigo, explicamos o que avaliar antes de cobrir o estacionamento da sua empresa em Curitiba e região.",
+    sections: [
+      {
+        title: "Comece pelo uso do estacionamento",
+        paragraphs: [
+          "Antes de falar de estrutura, descreva como o estacionamento funciona hoje: quantas vagas existem, quem usa — equipe, clientes, visitantes ou frota —, se há veículos maiores, como vans e utilitários, e se o local recebe carga e descarga. Também vale indicar os horários de maior movimento e os acessos que precisam continuar livres. É esse uso que orienta a altura livre da cobertura, a posição dos apoios e o desenho das vagas cobertas.",
+          "Um erro comum é tratar a cobertura como um telhado solto sobre o pátio. Na prática, ela muda a circulação: pilares mal posicionados atrapalham a manobra e a abertura das portas, e uma cobertura que ignora o fluxo de pedestres cria pontos de conflito entre carros e pessoas. O projeto precisa partir do funcionamento real do estacionamento, e não só das medidas do terreno.",
+        ],
+      },
+      {
+        title: "Pilares, vãos e circulação",
+        paragraphs: [
+          "A estrutura metálica permite vencer vãos maiores com menos apoios intermediários, o que ajuda a manter as vagas e as faixas de circulação livres. Mesmo assim, a posição de cada pilar precisa ser compatível com o desenho das vagas: o ideal é que os apoios fiquem nas divisas entre vagas ou fora das áreas de manobra, sem invadir o espaço de abertura das portas.",
+          "Também entram no estudo o piso existente, as instalações do local — iluminação, energia, câmeras, rede de drenagem — e o acesso para transporte das peças e montagem. Se a empresa continuará funcionando durante a obra, isso deve ser informado desde a conversa inicial, para que a possibilidade de separar as frentes de trabalho seja avaliada no projeto, sem promessa antecipada de prazo ou de resultado.",
+        ],
+      },
+      {
+        title: "Qual telha usar no estacionamento",
+        paragraphs: [
+          "Para estacionamento, onde ninguém permanece por longos períodos, a telha metálica simples costuma atender bem ao objetivo de proteger os veículos do sol e da chuva. A Alumimec trabalha com coberturas em telhas de aço, alumínio e policarbonato; o policarbonato, que deixa passar luz natural, pode fazer sentido em trechos junto a fachadas ou áreas de passagem, e a telha sanduíche termoacústica é a opção quando o conforto de quem permanece embaixo da cobertura também importa.",
+          "A escolha não é só do material da telha: inclinação, fixação, calhas e rufos fazem parte do mesmo conjunto. Uma cobertura de estacionamento concentra muita água de chuva numa área só, e o escoamento precisa levar essa água para onde ela não atrapalhe a circulação nem alague as vagas vizinhas. Calha subdimensionada ou encontro mal resolvido com paredes e outras coberturas são as causas mais comuns de problema em dia de chuva forte.",
+        ],
+      },
+      {
+        title: "Como funciona o projeto com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie o endereço, fotos do estacionamento e os dados disponíveis — medidas aproximadas da área, número de vagas, tipo de veículo e o que você quer proteger. A partir daí, a equipe avalia o projeto, o acesso ao local e o agendamento. Materiais, custos e prazo dependem da avaliação e da proposta, definidos após a visita e a análise do projeto — por isso nenhum valor é fechado sem conhecer o local.",
+          "A Alumimec trabalha com projeto, fabricação e montagem de coberturas metálicas, com equipe 100% própria e sem terceirização. São mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas, com garantia de 5 anos. A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra.",
+        ],
+      },
+      {
+        title: "Atendimento em Curitiba e região",
+        paragraphs: [
+          "A Alumimec atende Curitiba e os municípios da região metropolitana, em raio de até 80 km da sede, por deslocamento ao local da obra. Para consultar a disponibilidade para o estacionamento da sua empresa, envie o endereço e as características do local: a equipe avalia o projeto, o acesso e o agendamento. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. O atendimento é de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "A cobertura muda o número de vagas do estacionamento?",
+        answer:
+          "Não necessariamente, mas isso só se confirma no projeto. A posição dos pilares precisa ser compatível com o desenho das vagas e com a circulação; geometria do terreno, acessos e condições do imóvel são avaliados em conjunto.",
+      },
+      {
+        question: "Qual telha é melhor para cobertura de estacionamento?",
+        answer:
+          "Para vagas onde ninguém permanece, a telha metálica simples costuma atender bem. O policarbonato deixa passar luz natural e pode servir em trechos junto a fachadas; a telha sanduíche termoacústica faz sentido quando o conforto de quem fica embaixo da cobertura importa. A escolha depende do uso do espaço.",
+      },
+      {
+        question: "A empresa pode continuar funcionando durante a montagem?",
+        answer:
+          "Isso precisa ser avaliado no projeto, considerando acesso, circulação e segurança do local. Informe essa necessidade já na conversa inicial para que a possibilidade de separar as frentes de trabalho seja estudada, sem promessa antecipada.",
+      },
+      {
+        question: "Como peço um orçamento de cobertura para o estacionamento?",
+        answer:
+          "Envie o endereço, fotos do local, as medidas aproximadas da área e o número de vagas pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      { name: "Cobertura para estacionamentos", url: "/aplicacoes/cobertura-de-estacionamentos" },
+      { name: "Cobertura para garagem de condomínio", url: "/blog/cobertura-para-garagem-de-condominio" },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
