@@ -539,6 +539,39 @@ const drafts: Draft[] = [
       ],
     ],
   },
+  {
+    name: "Batel",
+    city: "Curitiba",
+    slug: "batel",
+    topic: "Cobertura metálica no Batel, em Curitiba: vagas e área comercial",
+    description:
+      "Planeje uma cobertura metálica no Batel, em Curitiba: uso das vagas, circulação, acesso para montagem e as informações para consultar a Alumimec.",
+    service: 1,
+    sections: [
+      [
+        "Descreva como o estacionamento é usado",
+        "Explique o que a cobertura vai proteger no Batel — vagas de clientes, da equipe, de um condomínio comercial ou área de carga — e como o local funciona nos horários de maior movimento. Informe se há circulação de pedestres junto aos veículos e quais acessos precisam continuar livres. O uso definido antes do formato da estrutura evita pilares em área de manobra ou de abertura de portas; medidas aproximadas ajudam na conversa inicial, mas não determinam apoios, vãos ou quantidade de vagas.",
+      ],
+      [
+        "Inclua circulação e escoamento no estudo",
+        "Fotografe as entradas do imóvel, a largura dos acessos e o entorno imediato da área a cobrir. Uma cobertura de estacionamento concentra a água da chuva numa área só: calhas, rufos e o destino dessa água precisam ser compatibilizados com a drenagem existente, sem alagar vagas vizinhas nem a faixa de circulação. Indique também iluminação, câmeras e outras instalações que devem conviver com a nova cobertura.",
+      ],
+      [
+        "Compare propostas com o mesmo escopo",
+        "Esclareça o que está incluído em projeto, fabricação, montagem, telhas, calhas, rufos e acabamento, e se o imóvel continuará funcionando durante a obra, para que a possibilidade de separar as atividades seja avaliada. Se o imóvel for compartilhado, identifique quem aprova a proposta. A comparação correta é entre propostas com o mesmo escopo — sem promessa de prazo ou de resultado que não esteja na proposta.",
+      ],
+    ],
+    faq: [
+      [
+        "A cobertura determina o número de vagas do estacionamento?",
+        "Não sozinha. Geometria do terreno, circulação, acessos e condições do imóvel precisam ser avaliados em conjunto no projeto.",
+      ],
+      [
+        "A Alumimec atende o Batel, em Curitiba?",
+        "Sim, por deslocamento ao local da obra, a partir da sede em São José dos Pinhais. Envie o endereço com CEP, fotos e as medidas aproximadas para que projeto, acesso e agendamento sejam avaliados. Não há outra filial declarada.",
+      ],
+    ],
+  },
 ];
 export const STAGE_THREE_GUIDES: LocalGuide[] = drafts.map((d) => {
   const m = territory.municipalities.find((m) => m.city === d.city)!;
