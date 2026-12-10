@@ -21,6 +21,10 @@ export const SERVICE_GUIDES: ServiceGuide[] = [
         "Separe estrutura, fechamento, cobertura, acessos e eventuais instalações complementares. Confira quais etapas estão incluídas: projeto, fabricação, tratamento das peças, transporte e montagem. Esclareça também quem prepara o terreno e os apoios. Uma comparação entre propostas só é útil quando os escopos são equivalentes.",
       ],
       [
+        "Vai começar com um galpão menor e ampliar depois?",
+        "Peça duas propostas comparáveis: uma para a etapa inicial e outra que já considere a expansão no planejamento. Nas duas, informe a finalidade de cada etapa, a área aproximada, onde vai acontecer a carga e descarga e o que precisa continuar funcionando. Peça que a equipe separe o que será contratado agora do que fica para depois. A reserva de espaço no terreno, sozinha, não garante que a estrutura possa ser ampliada.",
+      ],
+      [
         "Prepare o local para receber a estrutura",
         "A montagem depende das condições de acesso, da área para descarga e da compatibilidade com os apoios previstos. Envie fotos do terreno e dos caminhos de entrada. Se houver atividade no imóvel, explique como ela funciona para discutir a sequência do serviço e as interferências. O cronograma deve resultar dessa avaliação.",
       ],
