@@ -572,6 +572,39 @@ const drafts: Draft[] = [
       ],
     ],
   },
+  {
+    name: "Campo Comprido",
+    city: "Curitiba",
+    slug: "campo-comprido",
+    topic: "Cobertura metálica no Campo Comprido, em Curitiba: lazer e vagas",
+    description:
+      "Planeje uma cobertura metálica no Campo Comprido, em Curitiba: área de lazer ou vagas, luz natural, circulação, escoamento e as informações para consultar a Alumimec.",
+    service: 1,
+    sections: [
+      [
+        "Descreva o que a cobertura vai proteger",
+        "Explique o uso pretendido no Campo Comprido — área de lazer com churrasqueira, vagas de garagem, espaço gourmet ou área comercial — e como o local funciona nos horários de maior uso. Informe se há circulação de pessoas junto ao espaço coberto e quais acessos precisam continuar livres. O uso definido antes do formato da estrutura evita pilares em área de passagem ou de abertura de portas; medidas aproximadas ajudam na conversa inicial, mas não determinam apoios nem vãos.",
+      ],
+      [
+        "Escolha a telha pelo uso, não só pelo material",
+        "Para área de lazer, o policarbonato deixa passar luz natural e mantém o ambiente claro; a telha metálica cria sombra fechada, com boa durabilidade e baixa manutenção; e a telha sanduíche termoacústica faz sentido quando o conforto de quem permanece embaixo da cobertura importa. Fotografe o local em horários diferentes e indique onde o sol bate, para que essa escolha entre no projeto com base no uso real do espaço.",
+      ],
+      [
+        "Inclua circulação e escoamento no estudo",
+        "Uma cobertura concentra a água da chuva numa área só: calhas, rufos e o destino dessa água precisam ser compatibilizados com a drenagem existente, sem alagar o entorno nem a faixa de circulação. Indique também iluminação, energia e outras instalações que devem conviver com a nova cobertura, e esclareça o que está incluído em projeto, fabricação, montagem, telhas e acabamento ao comparar propostas — sempre com o mesmo escopo, sem promessa de prazo ou resultado que não esteja na proposta.",
+      ],
+    ],
+    faq: [
+      [
+        "Qual telha usar numa cobertura no Campo Comprido?",
+        "Depende do uso: policarbonato para luz natural em área de lazer, telha metálica para sombra fechada em vagas e áreas de proteção, e telha sanduíche termoacústica quando conforto térmico e acústico importam. A definição é do projeto, após a avaliação do local.",
+      ],
+      [
+        "A Alumimec atende o Campo Comprido, em Curitiba?",
+        "Sim, por deslocamento ao local da obra, a partir da sede em São José dos Pinhais. Envie o endereço com CEP, fotos e as medidas aproximadas para que projeto, acesso e agendamento sejam avaliados. Não há outra filial declarada.",
+      ],
+    ],
+  },
 ];
 export const STAGE_THREE_GUIDES: LocalGuide[] = drafts.map((d) => {
   const m = territory.municipalities.find((m) => m.city === d.city)!;

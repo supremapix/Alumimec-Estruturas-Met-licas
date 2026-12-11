@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.alumimec.com.br/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -446,7 +446,7 @@
   </url>
   <url>
     <loc>https://www.alumimec.com.br/bairro/campo-comprido</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -1280,7 +1280,7 @@
   </url>
   <url>
     <loc>https://www.alumimec.com.br/blog</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1317,6 +1317,12 @@
   <url>
     <loc>https://www.alumimec.com.br/blog/cobertura-para-estacionamento-de-empresa-em-curitiba</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.alumimec.com.br/blog/cobertura-para-area-de-lazer-em-curitiba-como-escolher</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

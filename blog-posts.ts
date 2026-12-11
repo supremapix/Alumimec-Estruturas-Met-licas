@@ -497,4 +497,82 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "cobertura-para-area-de-lazer-em-curitiba-como-escolher",
+    title:
+      "Cobertura para área de lazer em Curitiba: como escolher a sua",
+    description:
+      "Cobertura para área de lazer em Curitiba e região: policarbonato, telha metálica ou sanduíche, luz natural, escoamento e o que avaliar antes de pedir o orçamento à Alumimec.",
+    date: "2026-12-11",
+    image: "/cobertura-area-lazer-curitiba.svg",
+    imageAlt:
+      "Cobertura para área de lazer em Curitiba com estrutura metálica e policarbonato sobre churrasqueira — Alumimec, (41) 99631-5885",
+    intro:
+      "Quem tem área de lazer em Curitiba conhece o roteiro: o churrasco começa com sol e termina com todo mundo correndo da chuva. Cobrir esse espaço com estrutura metálica resolve o problema e ainda valoriza o uso da área o ano inteiro — mas a escolha da cobertura muda completamente o ambiente. Luz natural, sombra, calor e escoamento da água precisam ser pensados juntos. Neste artigo, explicamos como escolher a cobertura para a sua área de lazer em Curitiba e região, sem promessa de preço ou prazo: só o que avaliar antes do orçamento.",
+    sections: [
+      {
+        title: "Comece pelo uso da área de lazer",
+        paragraphs: [
+          "Antes de falar de material, descreva como a área é usada: churrasqueira, mesa para quantas pessoas, espaço gourmet, piscina por perto, área de descanso ou tudo isso junto. Informe também se o espaço recebe sol direto em algum horário, se há janelas da casa voltadas para ele e quais acessos precisam continuar livres. É esse uso que orienta a altura da cobertura, a posição dos pilares e o quanto de luz natural faz sentido manter.",
+          "Um erro comum é cobrir a área inteira sem pensar na circulação. Pilares mal posicionados atrapalham a passagem ao redor da mesa e da churrasqueira, e uma cobertura que ignora a fumaça cria desconforto justamente onde as pessoas ficam. O projeto precisa partir do funcionamento real do espaço, e não só das medidas do piso.",
+        ],
+      },
+      {
+        title: "Policarbonato: luz natural para a área de lazer",
+        paragraphs: [
+          "O policarbonato deixa passar luz natural e é a escolha que a própria Alumimec destaca para áreas de lazer, justamente onde a claridade valoriza o ambiente. Com ele, o espaço continua claro durante o dia, as plantas do entorno não ficam no escuro e a ligação visual com o quintal se mantém. É a opção mais comum para coberturas de churrasqueira, varandas e espaços de convivência.",
+          "Por outro lado, quem quer sombra fechada e ambiente mais fresco em dias de sol forte pode preferir outra solução — ou combinar trechos: policarbonato sobre a mesa e telha fechada sobre a churrasqueira, por exemplo. Essa combinação só se define no projeto, avaliando orientação do sol, medidas e o resultado que você espera.",
+        ],
+      },
+      {
+        title: "Telha metálica e telha sanduíche: quando fazem sentido",
+        paragraphs: [
+          "A telha metálica fecha a cobertura e cria sombra completa, com boa durabilidade e baixa manutenção. A Alumimec trabalha com telhas de aço, alumínio e policarbonato. Em áreas de lazer ligadas a um espaço gourmet fechado, ou onde o objetivo é proteger móveis e equipamentos do sol e da chuva, a telha metálica costuma atender bem.",
+          "Já a telha sanduíche termoacústica entra quando o conforto de quem permanece embaixo da cobertura importa — menos calor irradiado e menos ruído de chuva sobre o ambiente. A escolha entre policarbonato, telha metálica e sanduíche depende do uso, e nenhum material é o certo para todos os casos.",
+        ],
+      },
+      {
+        title: "Estrutura, calhas e escoamento",
+        paragraphs: [
+          "A estrutura metálica permite vencer vãos com poucos apoios intermediários, o que mantém a área de lazer livre para mesa, circulação e uso. Mesmo assim, a posição de cada pilar, o piso existente e as instalações do local — iluminação, energia, ponto de água — entram no estudo antes da fabricação.",
+          "Inclinação, fixação, calhas e rufos fazem parte do mesmo conjunto: uma cobertura concentra muita água de chuva numa área só, e o escoamento precisa levar essa água para onde ela não atrapalhe o uso nem alague o entorno. Encontro mal resolvido com paredes e outras coberturas é a causa mais comum de problema em dia de chuva forte em Curitiba.",
+        ],
+      },
+      {
+        title: "Como funciona o projeto com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie o endereço, fotos da área de lazer e as medidas aproximadas, contando como o espaço é usado. A partir daí, a equipe avalia o projeto, o acesso ao local e o agendamento. Materiais, custos e prazo dependem da avaliação e da proposta, definidos após a visita e a análise do projeto — por isso nenhum valor é fechado sem conhecer o local.",
+          "A Alumimec trabalha com projeto, fabricação e montagem de coberturas metálicas, com equipe 100% própria e sem terceirização. São mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas, com garantia de 5 anos. A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Qual cobertura é melhor para área de lazer: policarbonato ou telha metálica?",
+        answer:
+          "Depende do uso. O policarbonato deixa passar luz natural e valoriza churrasqueiras, varandas e espaços de convivência. A telha metálica cria sombra fechada, com boa durabilidade e baixa manutenção. Também é possível combinar trechos dos dois materiais, conforme o projeto.",
+      },
+      {
+        question: "A cobertura de área de lazer pode ser combinada com a churrasqueira?",
+        answer:
+          "Sim, desde que o projeto considere a fumaça, a circulação ao redor da mesa e a posição dos pilares. Informe como a área é usada já na conversa inicial para que esses pontos entrem no estudo.",
+      },
+      {
+        question: "Preciso de projeto para cobrir minha área de lazer?",
+        answer:
+          "A Alumimec trabalha com projeto, fabricação e montagem. Medidas, apoios, telha, calhas e escoamento são definidos a partir da avaliação do local — nenhum valor ou prazo é fechado sem conhecer o espaço.",
+      },
+      {
+        question: "Como peço um orçamento de cobertura para área de lazer?",
+        answer:
+          "Envie o endereço, fotos do local e as medidas aproximadas pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      { name: "Estruturas Residenciais", url: "/servicos/estruturas-residenciais" },
+      { name: "Policarbonato ou telha metálica", url: "/blog/policarbonato-ou-telha-metalica-qual-cobertura-escolher" },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
