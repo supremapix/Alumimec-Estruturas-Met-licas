@@ -575,4 +575,85 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "galpao-industrial-em-curitiba-passo-a-passo-do-projeto",
+    title:
+      "Galpão industrial em Curitiba: passo a passo do projeto à montagem",
+    description:
+      "Galpão industrial em Curitiba e região: como funciona o projeto em estrutura metálica, da definição do uso à fabricação e montagem, e o que avaliar antes do orçamento com a Alumimec.",
+    date: "2026-12-12",
+    image: "/galpao-industrial-curitiba.svg",
+    imageAlt:
+      "Galpão industrial em Curitiba com estrutura metálica em aço e telha metálica em montagem — Alumimec, (41) 99631-5885",
+    intro:
+      "Quem precisa de um galpão industrial em Curitiba geralmente tem uma pergunta antes de todas: por onde começar? A resposta não é o material nem o tamanho — é o uso. Um galpão para armazenagem, um para produção e um para oficina pedem vãos, alturas e acessos diferentes, e é isso que o projeto em estrutura metálica organiza antes de qualquer peça ser fabricada. Neste artigo, mostramos o passo a passo de um galpão industrial com a Alumimec, da conversa inicial à montagem, sem promessa de preço ou prazo: só o que avaliar em cada etapa.",
+    sections: [
+      {
+        title: "Passo 1: defina o uso do galpão",
+        paragraphs: [
+          "Descreva o que vai funcionar dentro do galpão: armazenagem, produção, oficina, centro de distribuição, área comercial ou uma combinação dessas atividades. Informe se haverá mezanino, escritório, área de carga e descarga, circulação de empilhadeiras ou de caminhões e quais acessos precisam ficar livres. É esse uso que orienta o vão livre, a altura útil e a posição dos pilares.",
+          "Um galpão pensado só pela metragem costuma criar problema depois: pilar no meio da área de manobra, altura insuficiente para a prateleira ou para o equipamento, porta no lugar errado. Definir o uso primeiro evita retrabalho e faz a estrutura trabalhar a favor da operação, e não contra ela.",
+        ],
+      },
+      {
+        title: "Passo 2: projeto da estrutura metálica",
+        paragraphs: [
+          "Com o uso definido, entra o projeto: pórticos, tesouras, terças, contraventamentos e apoios são dimensionados para o terreno e para as cargas do galpão. A estrutura metálica permite vencer grandes vãos com poucos apoios intermediários, o que mantém o interior livre para armazenagem e circulação — uma das razões de ser a escolha mais comum em galpões industriais e comerciais.",
+          "Nesta etapa também se definem a cobertura e os fechamentos. A Alumimec trabalha com telhas de aço, alumínio e policarbonato, além de telha sanduíche termoacústica quando o conforto térmico e acústico de quem trabalha dentro do galpão importa. Calhas, rufos e o escoamento da água da chuva fazem parte do mesmo estudo, assim como iluminação, energia e outras instalações que vão conviver com a estrutura.",
+        ],
+      },
+      {
+        title: "Passo 3: fabricação das peças",
+        paragraphs: [
+          "Aprovado o projeto, as peças são fabricadas sob medida para aquela obra: pilares, vigas, tesouras e demais componentes chegam ao local prontos para a montagem, o que reduz o tempo de obra no terreno em comparação com métodos que dependem de execução peça a peça no local. A Alumimec trabalha com projeto, fabricação e montagem, com equipe 100% própria e sem terceirização.",
+          "Antes de fechar, esclareça o que está incluído na proposta: projeto, fabricação, montagem, telhas, calhas, fechamentos e acabamentos. Comparar propostas só faz sentido com o mesmo escopo — uma proposta sem telha ou sem calha não é mais barata, é menor. Materiais, custos e prazo dependem da avaliação do projeto e são definidos na proposta, após a análise do local.",
+        ],
+      },
+      {
+        title: "Passo 4: montagem no local da obra",
+        paragraphs: [
+          "Na montagem, a estrutura é levantada e fixada conforme o projeto, seguida da cobertura, das calhas e dos acabamentos previstos. O acesso ao terreno, o espaço para descarregar as peças e o funcionamento do entorno durante a obra são avaliados antes, para que a montagem aconteça de forma organizada e segura.",
+          "Se o galpão é uma ampliação de uma estrutura existente, informe isso já na conversa inicial: a ligação entre o novo e o existente, o escoamento conjunto da água e a continuidade da operação durante a obra entram no estudo. O mesmo vale para mezaninos e coberturas complementares, que podem ser previstos desde o projeto para não exigirem adaptação depois.",
+        ],
+      },
+      {
+        title: "Como funciona o atendimento com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie o endereço do terreno ou do imóvel, fotos do local e as medidas aproximadas, contando o uso pretendido para o galpão. A partir daí, a equipe avalia o projeto, o acesso e o agendamento. Nenhum valor é fechado sem conhecer o local e o escopo — é essa avaliação que sustenta a proposta.",
+          "São mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas, com garantia de 5 anos. A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "O que preciso informar para orçar um galpão industrial?",
+        answer:
+          "O endereço do local, fotos, medidas aproximadas e o uso pretendido: armazenagem, produção, oficina ou área comercial, com ou sem mezanino e área de carga e descarga. É o uso que orienta vão, altura e posição dos pilares no projeto.",
+      },
+      {
+        question: "A Alumimec faz o projeto, a fabricação e a montagem do galpão?",
+        answer:
+          "Sim. A Alumimec trabalha com projeto, fabricação e montagem de estruturas metálicas, com equipe 100% própria e sem terceirização, e garantia de 5 anos.",
+      },
+      {
+        question: "Qual telha usar na cobertura do galpão industrial?",
+        answer:
+          "Depende do uso. A telha metálica é a mais comum em galpões, com boa durabilidade e baixa manutenção. A telha sanduíche termoacústica faz sentido quando conforto térmico e acústico importam, e o policarbonato pode entrar em trechos onde a luz natural é desejada. A definição é do projeto.",
+      },
+      {
+        question: "Como peço um orçamento de galpão industrial em Curitiba?",
+        answer:
+          "Envie o endereço, fotos do local e as medidas aproximadas pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Galpões Industriais", url: "/servicos/galpoes-industriais" },
+      { name: "Mezaninos Metálicos", url: "/servicos/mezaninos-metalicos" },
+      {
+        name: "Estrutura metálica ou alvenaria",
+        url: "/blog/estrutura-metalica-ou-alvenaria-qual-vale-mais-a-pena",
+      },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];

@@ -605,6 +605,39 @@ const drafts: Draft[] = [
       ],
     ],
   },
+  {
+    name: "Capão Raso",
+    city: "Curitiba",
+    slug: "capao-raso",
+    topic: "Cobertura metálica no Capão Raso, em Curitiba: comércio e vagas",
+    description:
+      "Planeje uma cobertura metálica no Capão Raso, em Curitiba: vagas de clientes, área de carga e descarga, circulação e as informações para consultar a Alumimec.",
+    service: 1,
+    sections: [
+      [
+        "Descreva o movimento do comércio ou da empresa",
+        "Explique como o local funciona no Capão Raso — loja, oficina, depósito, prestadora de serviços ou outro uso — e onde clientes, funcionários e fornecedores param e circulam. Informe se há área de carga e descarga, manobra de veículos e acessos que precisam continuar livres nos horários de maior movimento. É esse funcionamento que orienta a posição dos apoios: cobertura boa é a que protege sem travar a operação.",
+      ],
+      [
+        "Separe vagas, circulação e carga no estudo",
+        "Vaga de cliente, faixa de pedestres e área de descarga pedem tratamentos diferentes. Indique onde as pessoas descem do carro, por onde entram no imóvel e onde a mercadoria é movimentada, para que pilares e calhas não fiquem justamente no caminho. Medidas aproximadas e fotos do local em horário de movimento ajudam na conversa inicial, mas apoios e vãos são definidos no projeto, após a avaliação.",
+      ],
+      [
+        "Escolha a telha e resolva o escoamento",
+        "Para vagas e áreas de proteção, a telha metálica cria sombra fechada, com boa durabilidade e baixa manutenção; onde a luz natural importa, o policarbonato pode entrar em trechos; e a telha sanduíche termoacústica faz sentido quando pessoas permanecem embaixo da cobertura. Uma cobertura concentra a água da chuva numa área só: calhas, rufos e o destino dessa água precisam ser compatibilizados com a drenagem existente, sem alagar vagas nem faixa de circulação. Ao comparar propostas, confira o mesmo escopo — projeto, fabricação, montagem, telhas e acabamento — sem promessa de prazo ou resultado que não esteja na proposta.",
+      ],
+    ],
+    faq: [
+      [
+        "Qual telha usar numa cobertura comercial no Capão Raso?",
+        "Depende do uso: telha metálica para sombra fechada em vagas e áreas de proteção, policarbonato onde a luz natural importa e telha sanduíche termoacústica quando conforto térmico e acústico fazem diferença. A definição é do projeto, após a avaliação do local.",
+      ],
+      [
+        "A Alumimec atende o Capão Raso, em Curitiba?",
+        "Sim, por deslocamento ao local da obra, a partir da sede em São José dos Pinhais. Envie o endereço com CEP, fotos e as medidas aproximadas para que projeto, acesso e agendamento sejam avaliados. Não há outra filial declarada.",
+      ],
+    ],
+  },
 ];
 export const STAGE_THREE_GUIDES: LocalGuide[] = drafts.map((d) => {
   const m = territory.municipalities.find((m) => m.city === d.city)!;
