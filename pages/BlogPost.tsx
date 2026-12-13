@@ -24,7 +24,7 @@ export default function BlogPost() {
         title={`${post.title} | Alumimec`}
         description={post.description}
         canonical={path}
-        ogImage={post.image}
+        ogImage={post.image.endsWith(".svg") ? "/galpoes-metalicos-pre-fabricados-hero-imagem.jpg" : post.image}
         breadcrumbs={[
           { name: "Início", url: "/" },
           { name: "Blog", url: "/blog" },
