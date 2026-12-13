@@ -1,3 +1,4 @@
+import AlumimecHomeHero from "../components/AlumimecHomeHero";
 import { ConstructionHomeSection } from "./ConstructionPages";
 import InstagramSection from "../components/InstagramSection";
 import ApplicationLinks from "../components/ApplicationLinks";
@@ -44,45 +45,7 @@ export default function Home() {
           description: s.description,
         }))}
       />
-      <section className="hero" id="inicio">
-        <div className="wrap hero-grid">
-          <div className="hero-copy">
-            <p className="eyebrow">ALUMIMEC / ESTRUTURAS METÁLICAS</p>
-            <h1>
-              Coberturas metálicas
-              <br />
-              e galpões em aço
-              <br />
-              <em>em Curitiba e região.</em>
-            </h1>
-            <p>
-              Galpões, coberturas e soluções em aço para projetos industriais,
-              comerciais e residenciais em Curitiba e região.
-            </p>
-            <ContactActions />
-            <a className="text-link" href="#servicos">
-              Encontre a solução para sua obra ↓
-            </a>
-          </div>
-          <figure className="hero-photo">
-            <Photo
-              src="/galpoes-metalicos-pre-fabricados-hero-imagem.jpg"
-              alt="Estrutura metálica de galpão do acervo Alumimec, com pilares e treliças de cobertura"
-              width="1200"
-              height="800"
-              fetchPriority="high"
-            />
-            <figcaption>
-              DO PROJETO À MONTAGEM <span>Acervo Alumimec</span>
-            </figcaption>
-          </figure>
-        </div>
-        <div className="hero-strip wrap">
-          <span>01 / Projeto</span>
-          <span>02 / Fabricação</span>
-          <span>03 / Montagem</span>
-        </div>
-      </section>
+      <AlumimecHomeHero />
       <section id="servicos" className="section wrap">
         <div className="section-heading">
           <div>
