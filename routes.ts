@@ -1,5 +1,6 @@
 import { CONSTRUCTION_BASE, CONSTRUCTIONS, CONSTRUCTION_TITLE, CONSTRUCTION_DESCRIPTION, constructionPath, constructionTitle } from "./construction-content";
 import { COVERAGE_TITLE, COVERAGE_DESCRIPTION } from "./coverage-area";
+import { RADIUS_PATH, RADIUS_TITLE, RADIUS_DESCRIPTION } from "./coverage-radius";
 import { APPLICATIONS, applicationPath } from "./application-content";
 import { LOCAL_GUIDES } from "./local-guides";
 import { BLOG_POSTS, blogPath } from "./blog-posts";
@@ -126,6 +127,7 @@ export const getAllRoutes = (): RouteConfig[] => {
     priority: 0.8,
     changefreq: "monthly",
   });
+  routes.push({ path: RADIUS_PATH, title: RADIUS_TITLE, description: RADIUS_DESCRIPTION, type: "coverage", priority: 0.7, changefreq: "monthly" });
   routes.push({
     path: CONSTRUCTION_BASE, title: constructionTitle(CONSTRUCTION_TITLE),
     description: CONSTRUCTION_DESCRIPTION, type: "construction", priority: 0.8, changefreq: "monthly",

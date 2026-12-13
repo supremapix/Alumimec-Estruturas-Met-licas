@@ -315,6 +315,7 @@ export default function Home() {
               . Projeto, condições de acesso, logística e agendamento são
               avaliados com a equipe para cada obra.
             </p>
+            <a className="text-link" href="/atendimento/parana-santa-catarina-ate-100-km-de-curitiba">Consultar cidades de PR e SC até 100 km →</a>
             <a className="text-link" href="/atendimento">
               Buscar bairros, municípios e consultar o raio de 80 km ↗
             </a>

@@ -2389,21 +2389,47 @@
     },
     {
       "city": "Tijucas do Sul",
-      "source": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/bairros/shp/UF/PR_bairros_CD2022.zip",
-      "year": 2022,
-      "names": [],
-      "sourceLabel": "malha de bairros do IBGE de 2022",
-      "classification": "malha-ibge",
-      "scopeNote": "Base datada de 2022. Não demonstra alterações territoriais posteriores."
+      "source": "https://rotaruralsergiuserdelyi.tijucasdosul.pr.gov.br/",
+      "year": 2026,
+      "names": [
+        {
+          "name": "Centro",
+          "code": null
+        },
+        {
+          "name": "Gama",
+          "code": null
+        },
+        {
+          "name": "Lagoa",
+          "code": null
+        },
+        {
+          "name": "Lagoinha",
+          "code": null
+        }
+      ],
+      "sourceLabel": "Rota Rural Sergius Erdelyi, da Prefeitura de Tijucas do Sul",
+      "classification": "referencias-servico-publico",
+      "scopeNote": "Lista parcial de nomes usados na fonte pública. Não é delimitação cadastral ou inventário completo de bairros; confirme a denominação atual no endereço da obra."
     },
     {
       "city": "Tunas do Paraná",
-      "source": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/bairros/shp/UF/PR_bairros_CD2022.zip",
-      "year": 2022,
-      "names": [],
-      "sourceLabel": "malha de bairros do IBGE de 2022",
-      "classification": "malha-ibge",
-      "scopeNote": "Base datada de 2022. Não demonstra alterações territoriais posteriores."
+      "source": "https://tunasdoparana.pr.gov.br/uploads/pagina/arquivos/BOLETIM-CORONA-18-10-2021-14H00.pdf#page=1",
+      "year": 2021,
+      "names": [
+        {
+          "name": "Ouro Fino",
+          "code": null
+        },
+        {
+          "name": "Pacas",
+          "code": null
+        }
+      ],
+      "sourceLabel": "nomes territoriais da publicação municipal de 18/10/2021, página 1",
+      "classification": "referencias-servico-publico",
+      "scopeNote": "Lista parcial de nomes usados na fonte pública. Não é delimitação cadastral ou inventário completo de bairros; confirme a denominação atual no endereço da obra."
     }
   ]
 }

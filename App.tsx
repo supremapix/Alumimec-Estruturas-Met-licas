@@ -3,6 +3,8 @@ import ApplicationPage from "./pages/ApplicationPage";
 import { ConstructionHub, ConstructionDetail } from "./pages/ConstructionPages";
 import { CONSTRUCTION_BASE } from "./construction-content";
 import CoverageHub from "./pages/CoverageHub";
+import RadiusHub from "./pages/RadiusHub";
+import { RADIUS_PATH } from "./coverage-radius";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import NeighborhoodGuide from "./pages/NeighborhoodGuide";
@@ -58,6 +60,7 @@ const App: React.FC = () => {
             element={<ApplicationPage />}
           />
           <Route path="/atendimento" element={<CoverageHub />} />
+          <Route path={RADIUS_PATH} element={<RadiusHub />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:postSlug" element={<BlogPost />} />
           <Route path="*" element={<NotFound />} />

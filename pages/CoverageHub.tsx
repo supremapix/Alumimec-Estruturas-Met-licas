@@ -2,6 +2,7 @@ import React from "react";
 import { SERVICES } from "../constants";
 import { servicePath } from "../routes";
 import CoverageExplorer from "../components/CoverageExplorer";
+import { RADIUS_PATH } from "../coverage-radius";
 import {
   COVERAGE_REFERENCE,
   COVERAGE_TITLE,
@@ -35,6 +36,11 @@ export default function CoverageHub() {
           objetivo do projeto e as condições de acesso para combinar a avaliação
           e o agendamento.
         </p>
+        <nav aria-label="Diretórios de atendimento" className="territory-list coverage-cards">
+          <div className="coverage-note"><h2>Bairros de Curitiba</h2><p>75 bairros oficiais e uma seleção de nomes populares para identificar o endereço.</p><a className="text-link" href="/cidade/curitiba#bairros">Consultar bairros de Curitiba →</a></div>
+          <div className="coverage-note"><h2>Região Metropolitana</h2><p>Abra a página do município para ver os bairros e referências disponíveis e preparar sua consulta.</p><a className="text-link" href="#localidades">Consultar os 29 municípios da RMC →</a></div>
+          <div className="coverage-note"><h2>Paraná e Santa Catarina</h2><p>Veja as sedes municipais até 100 km de Curitiba em linha reta. Atendimento e logística são confirmados pelo CEP.</p><a className="text-link" href={RADIUS_PATH}>Abrir a lista de localidades de PR e SC →</a></div>
+        </nav>
         <ContactActions subject="Quero informar a localidade e preparar meu projeto." />
         <div className="coverage-note">
           <h2>Uma sede. Atendimento no local da sua obra.</h2>
@@ -61,7 +67,9 @@ export default function CoverageHub() {
       <CoverageExplorer />
       <section className="section region">
         <div className="wrap">
-          <h2>Conecte a localidade ao serviço</h2>
+          <h2>Encontre a solução para sua obra</h2>
+          <p>Comece pelo uso: galpão para produção ou estoque, cobertura para proteger a operação, mezanino para ganhar espaço, escada para circulação ou portão para controlar acesso. Depois informe a cidade, o bairro e o CEP.</p>
+          <p><a className="text-link" href="/construcoes">Ver tipos de construção →</a> <a className="text-link" href="/blog">Ler guias para comparar propostas →</a></p>
           <p>
             Galpões e coberturas têm decisões diferentes de mezaninos, escadas e
             portões. Leia o guia do serviço e leve a necessidade ao planejador

@@ -1,3 +1,4 @@
+import { CURITIBA_GUIDES } from "./local-guides-curitiba";
 import { STAGE_FOUR_GUIDES } from "./local-guides-stage4";
 import { STAGE_THREE_GUIDES } from "./local-guides-stage3";
 import { STAGE_TWO_GUIDES } from "./local-guides-stage2";
@@ -17,6 +18,7 @@ const curitiba =
   "https://www.curitiba.pr.gov.br/noticias/veja-como-entrar-em-contato-com-as-regionais-e-qual-delas-cuida-do-seu-bairro/40912";
 const sjp = "https://www.sjp.pr.gov.br/mapas-do-municipio/";
 export const LOCAL_GUIDES: LocalGuide[] = [
+  ...CURITIBA_GUIDES,
   {
     name: "Afonso Pena",
     city: "São José dos Pinhais",

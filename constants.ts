@@ -56,6 +56,9 @@ export const CITIES = [
 ];
 
 export const NEIGHBORHOODS = [
+  "Abranches",
+  "Ahú",
+  "Bigorrilho",
   "Vila Parolin",
   "Vila Torres",
   "Jardim Schaffer",
