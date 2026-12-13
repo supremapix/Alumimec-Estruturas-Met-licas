@@ -638,6 +638,39 @@ const drafts: Draft[] = [
       ],
     ],
   },
+  {
+    name: "Tatuquara",
+    city: "Curitiba",
+    slug: "tatuquara",
+    topic: "Cobertura metálica no Tatuquara, em Curitiba: garagem e comércio",
+    description:
+      "Planeje uma cobertura metálica no Tatuquara, em Curitiba: garagem residencial, vagas de comércio, apoios, calhas e as informações para consultar a Alumimec.",
+    service: 1,
+    sections: [
+      [
+        "Descreva se a cobertura é para casa ou comércio",
+        "Explique como o imóvel funciona no Tatuquara — casa, loja, oficina ou prestadora de serviços — e o que a cobertura precisa proteger: carro da família, vagas de clientes, mercadoria ou área de trabalho. Informe quantos veículos ficam embaixo, se o espaço também serve de passagem ou área de estar e como o portão abre. É esse uso que orienta vão, altura e posição dos apoios.",
+      ],
+      [
+        "Apoios sem travar vaga nem passagem",
+        "Pilar no meio da vaga ou calha pingando na entrada são problemas de projeto. Indique onde as pessoas descem do carro, por onde entram no imóvel e onde ficam portão, calçada e acesso de fornecedores. Medidas aproximadas e fotos do local ajudam na conversa inicial; fixação na parede ou pilares próprios são definidos no projeto, após a avaliação das condições do imóvel.",
+      ],
+      [
+        "Telha, calha e proposta com escopo completo",
+        "Para garagem e vagas, a telha metálica cria sombra fechada com boa durabilidade e baixa manutenção; o policarbonato entra onde a luz natural importa, e a telha sanduíche termoacústica quando pessoas permanecem embaixo da cobertura. Calhas e rufos conduzem a água da chuva sem alagar vaga, calçada ou terreno vizinho. Ao comparar propostas, confira o mesmo escopo — projeto, fabricação, montagem, telhas, calhas e acabamento — sem promessa de preço ou prazo que não esteja na proposta.",
+      ],
+    ],
+    faq: [
+      [
+        "Qual telha usar numa cobertura no Tatuquara?",
+        "Depende do uso: telha metálica para sombra fechada em garagem e vagas, policarbonato onde a luz natural importa e telha sanduíche termoacústica quando conforto térmico e acústico fazem diferença. A definição é do projeto, após a avaliação do local.",
+      ],
+      [
+        "A Alumimec atende o Tatuquara, em Curitiba?",
+        "Sim, por deslocamento ao local da obra, a partir da sede em São José dos Pinhais. Envie o endereço com CEP, fotos e as medidas aproximadas para que projeto, acesso e agendamento sejam avaliados. Não há outra filial declarada.",
+      ],
+    ],
+  },
 ];
 export const STAGE_THREE_GUIDES: LocalGuide[] = drafts.map((d) => {
   const m = territory.municipalities.find((m) => m.city === d.city)!;

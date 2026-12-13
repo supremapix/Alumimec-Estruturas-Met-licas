@@ -656,4 +656,85 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "cobertura-para-garagem-residencial-em-curitiba-como-escolher",
+    title:
+      "Cobertura para garagem residencial em Curitiba: como escolher",
+    description:
+      "Cobertura para garagem residencial em Curitiba: telha metálica, policarbonato ou sanduíche, apoios, calhas e o que informar para orçar com a Alumimec, sem preço inventado.",
+    date: "2026-12-13",
+    image: "/cobertura-garagem-residencial-curitiba.svg",
+    imageAlt:
+      "Cobertura para garagem residencial em Curitiba com estrutura metálica e telha metálica sobre o carro — Alumimec, (41) 99631-5885",
+    intro:
+      "A cobertura para garagem residencial em Curitiba resolve um problema simples: proteger o carro do sol, da chuva e do granizo sem transformar o quintal numa obra longa de alvenaria. A estrutura metálica é fabricada sob medida para o vão da sua garagem e montada no local, mas o resultado depende de escolhas feitas antes: onde ficam os apoios, qual telha usar, para onde vai a água da chuva e como a cobertura conversa com a casa. Neste artigo, a Alumimec mostra como escolher cada item e o que enviar para um orçamento bem feito.",
+    sections: [
+      {
+        title: "Comece pelo uso da garagem",
+        paragraphs: [
+          "Informe quantos carros ficam embaixo da cobertura, se o espaço também serve de área de lazer, depósito ou passagem para a casa e se há portão basculante ou de correr que precisa abrir sem bater na estrutura. Altura livre para abrir porta e porta-malas, circulação de pessoas e acesso de motos ou bicicletas entram no estudo. É esse uso que define vão, altura e posição dos pilares.",
+          "Cobertura boa em casa é a que não cria obstáculo novo: pilar no meio da vaga, calha pingando na passagem ou beiral jogando água no vizinho são problemas de projeto, não de material. Por isso fotos do local, medidas aproximadas da vaga e a posição do portão ajudam tanto na conversa inicial.",
+        ],
+      },
+      {
+        title: "Qual telha usar na garagem de casa",
+        paragraphs: [
+          "A telha metálica é a escolha mais comum para garagem residencial: cria sombra fechada, protege bem o veículo, tem boa durabilidade e baixa manutenção. O policarbonato deixa passar luz natural e funciona quando a garagem fica encostada em janelas da casa ou quando o espaço também é usado durante o dia. A telha sanduíche termoacústica faz sentido quando o conforto de quem fica embaixo importa, como numa garagem que vira área de estar.",
+          "A Alumimec trabalha com telhas de aço, alumínio e policarbonato, além de telha sanduíche termoacústica. Não existe telha certa no abstrato: existe a adequada ao seu uso, ao vão e à entrada de luz da casa. A definição final é do projeto, após a avaliação do local — desconfie de proposta que escolhe o material sem conhecer a garagem.",
+        ],
+      },
+      {
+        title: "Apoios, fixação e água da chuva",
+        paragraphs: [
+          "A estrutura pode ser apoiada em pilares próprios ou fixada na parede da casa, conforme o vão e as condições do local. Essa decisão é técnica e depende de avaliação: parede, piso e fundação precisam sustentar a cobertura com segurança. Informe se o piso já existe, se há desnível e se pretende ampliar a cobertura depois, para o projeto já prever essa possibilidade.",
+          "Uma cobertura concentra a água da chuva numa área só. Calhas, rufos e o destino dessa água precisam ser resolvidos no mesmo projeto, sem alagar a vaga, a calçada ou o terreno do vizinho. Em Curitiba e na região metropolitana, chuva forte é rotina: escoamento bem feito é parte da cobertura, não acessório opcional.",
+        ],
+      },
+      {
+        title: "O que comparar nas propostas",
+        paragraphs: [
+          "Compare propostas com o mesmo escopo: projeto, fabricação, montagem, telhas, calhas, rufos e acabamento. Uma proposta sem calha ou sem acabamento não é mais barata, é menor. Pergunte também quem executa a montagem e qual garantia é oferecida. A Alumimec trabalha com projeto, fabricação e montagem, equipe 100% própria, sem terceirização, e garantia de 5 anos.",
+          "Materiais, custos e prazo dependem da avaliação do local e do escopo, e são definidos na proposta. Por isso este artigo não traz preço por metro quadrado: sem conhecer vão, telha, apoios e acesso, qualquer número seria chute. Envie as informações do seu caso e receba a proposta do seu projeto, não uma tabela genérica.",
+        ],
+      },
+      {
+        title: "Como funciona o atendimento com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie o endereço, fotos da garagem e as medidas aproximadas da vaga pelo WhatsApp, contando quantos carros e qual uso você imagina para o espaço. A partir daí, a equipe avalia o projeto, o acesso e o agendamento da visita quando necessária.",
+          "São mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas. A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Qual a melhor telha para cobertura de garagem residencial?",
+        answer:
+          "Depende do uso: telha metálica para sombra fechada e proteção do carro, policarbonato onde a luz natural importa e telha sanduíche termoacústica quando conforto térmico e acústico fazem diferença. A definição é do projeto, após a avaliação do local.",
+      },
+      {
+        question: "A cobertura pode ser fixada na parede da casa?",
+        answer:
+          "Pode, quando as condições da parede e do vão permitem; em outros casos, pilares próprios são a solução. Essa decisão é técnica e depende da avaliação do local, do piso e da estrutura existente.",
+      },
+      {
+        question: "Preciso de calha na cobertura da garagem?",
+        answer:
+          "Sim, o escoamento faz parte do projeto: calhas e rufos conduzem a água da chuva sem alagar a vaga, a passagem ou o terreno vizinho. Confira se a proposta inclui calhas e acabamento no escopo.",
+      },
+      {
+        question: "Como peço um orçamento de cobertura para garagem em Curitiba?",
+        answer:
+          "Envie o endereço, fotos da garagem e as medidas aproximadas da vaga pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      { name: "Estruturas Residenciais", url: "/servicos/estruturas-residenciais" },
+      {
+        name: "Policarbonato ou telha metálica",
+        url: "/blog/policarbonato-ou-telha-metalica-qual-cobertura-escolher",
+      },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
