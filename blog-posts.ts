@@ -737,4 +737,85 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "escada-metalica-industrial-em-curitiba-como-planejar",
+    title:
+      "Escada metálica industrial em Curitiba: como planejar a sua",
+    description:
+      "Escada metálica industrial em Curitiba: uso, degraus, guarda-corpo, acesso ao mezanino e o que informar para orçar com a Alumimec, sem preço inventado.",
+    date: "2026-12-14",
+    image: "/escada-metalica-industrial-curitiba.svg",
+    imageAlt:
+      "Escada metálica industrial em Curitiba com guarda-corpo e acesso a mezanino em galpão — Alumimec, (41) 99631-5885",
+    intro:
+      "A escada metálica industrial em Curitiba é a peça que liga o térreo ao mezanino, ao escritório elevado ou à plataforma de trabalho sem ocupar a área útil do galpão com uma escada de alvenaria. Fabricada em aço sob medida e montada no local, ela precisa nascer do uso: quem sobe, com que frequência, carregando o quê e por onde a circulação do galpão passa. Neste artigo, a Alumimec mostra como planejar a escada, o que conferir nas propostas e o que enviar para um orçamento bem feito.",
+    sections: [
+      {
+        title: "Comece pelo uso e pela circulação",
+        paragraphs: [
+          "Informe para onde a escada leva — mezanino de estoque, escritório, área administrativa ou plataforma de manutenção — e quantas pessoas usam esse acesso ao longo do dia. Subida ocasional para conferir estoque pede uma solução; circulação constante de equipe com caixas e ferramentas pede outra, com largura, inclinação e patamar pensados para esse fluxo.",
+          "Mapeie também o que acontece embaixo e ao redor: passagem de empilhadeira ou paleteira, vagas, portas que abrem e área de carga. Escada boa em galpão é a que não cria gargalo novo na operação. Fotos do local, a altura entre os pisos e o espaço livre disponível ajudam muito na conversa inicial.",
+        ],
+      },
+      {
+        title: "Degraus, guarda-corpo e segurança",
+        paragraphs: [
+          "Em ambiente industrial, o degrau precisa dar aderência e leitura clara de onde pisar, inclusive com calçado de trabalho e em área com poeira. O guarda-corpo e o corrimão acompanham todo o lance e o patamar, sem interrupção justamente onde a pessoa muda de direção. São itens de segurança, não acabamento opcional — confira se estão no escopo da proposta.",
+          "A definição de largura, altura dos degraus, inclinação e fixações é do projeto, após a avaliação do local e do uso. Desconfie de proposta que promete medidas prontas sem conhecer o galpão: uma escada fora do padrão de uso vira risco e retrabalho, não economia.",
+        ],
+      },
+      {
+        title: "Escada e mezanino nascem juntos",
+        paragraphs: [
+          "Quando a escada acessa um mezanino metálico, os dois devem ser pensados no mesmo projeto: a posição da escada define onde fica a abertura no piso superior, como o guarda-corpo do mezanino se fecha e quanto de área útil sobra nos dois pavimentos. Planejar separado costuma gerar vão mal aproveitado e circulação travada.",
+          "Se o mezanino já existe, informe a altura do piso, onde a escada pode encostar e o que há embaixo desse ponto. A Alumimec trabalha com projeto, fabricação e montagem de estruturas metálicas, incluindo mezaninos e escadas industriais, com equipe 100% própria, sem terceirização, e garantia de 5 anos.",
+        ],
+      },
+      {
+        title: "O que comparar nas propostas",
+        paragraphs: [
+          "Compare propostas com o mesmo escopo: projeto, fabricação, montagem, degraus, guarda-corpo, corrimão, patamar e acabamento. Uma proposta sem guarda-corpo ou sem patamar não é mais barata, é menor — e deixa a segurança pela metade. Pergunte também quem executa a montagem e qual garantia é oferecida.",
+          "Materiais, custos e prazo dependem da avaliação do local e do escopo, e são definidos na proposta. Por isso este artigo não traz preço por metro ou por degrau: sem conhecer altura, uso, acesso e fixações, qualquer número seria chute. Envie as informações do seu caso e receba a proposta do seu projeto.",
+        ],
+      },
+      {
+        title: "Como funciona o atendimento com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie o endereço, fotos do local, a altura entre os pisos e o uso que você imagina para a escada pelo WhatsApp. A partir daí, a equipe avalia o projeto, o acesso para montagem e o agendamento da visita quando necessária.",
+          "São mais de 25 anos de experiência, mais de 200 projetos entregues e mais de 500 estruturas. A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "A escada metálica serve para acessar mezanino?",
+        answer:
+          "Sim, é o uso mais comum: escada e mezanino planejados juntos definem abertura no piso, guarda-corpo e circulação nos dois pavimentos. Se o mezanino já existe, informe altura do piso e onde a escada pode encostar.",
+      },
+      {
+        question: "O guarda-corpo está incluído na escada industrial?",
+        answer:
+          "Ele faz parte da segurança da escada e deve estar no escopo, junto com corrimão e patamar quando o projeto pede. Ao comparar propostas, confira se esses itens estão incluídos — proposta sem eles é menor, não mais barata.",
+      },
+      {
+        question: "Preciso informar o que para orçar uma escada metálica?",
+        answer:
+          "Endereço, fotos do local, altura entre os pisos, espaço livre disponível e o uso: quem sobe, com que frequência e carregando o quê. Com isso a equipe avalia projeto, acesso e agendamento.",
+      },
+      {
+        question: "Como peço um orçamento de escada metálica em Curitiba?",
+        answer:
+          "Envie as informações pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Escadas Industriais", url: "/servicos/escadas-industriais" },
+      { name: "Mezaninos Metálicos", url: "/servicos/mezaninos-metalicos" },
+      {
+        name: "Mezanino metálico em Curitiba",
+        url: "/blog/mezanino-metalico-em-curitiba-ampliar-area-util",
+      },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
