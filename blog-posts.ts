@@ -818,4 +818,84 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "portao-industrial-em-curitiba-como-planejar",
+    title: "Portão industrial em Curitiba: como planejar o seu",
+    description:
+      "Portão industrial em Curitiba: vão livre, tipo de abertura, trilho, fechamento e o que informar para orçar com a Alumimec, sem preço inventado.",
+    date: "2026-12-15",
+    image: "/portao-industrial-curitiba.svg",
+    imageAlt:
+      "Portão industrial metálico de correr em Curitiba na entrada de galpão — Alumimec, (41) 99631-5885",
+    intro:
+      "O portão industrial em Curitiba é a peça que controla a entrada de caminhões, veículos e pessoas no galpão, na fábrica ou no centro de distribuição. Quando ele é mal planejado, o problema aparece todo dia: manobra travada, fila na calçada, trilho danificado e manutenção constante. Fabricado em aço sob medida e montado no local, o portão precisa nascer do uso real da operação. Neste artigo, a Alumimec mostra como planejar o seu, o que conferir nas propostas e o que enviar para um orçamento bem feito.",
+    sections: [
+      {
+        title: "Comece pelo vão livre e pelo tipo de veículo",
+        paragraphs: [
+          "Informe a largura e a altura livres que a entrada precisa ter: é carro de passeio, furgão, caminhão ou carreta que passa por ali? O vão livre define o tamanho da folha do portão e o espaço que ela ocupa aberta. Meça também a distância até a rua, a inclinação do piso e se há calçada ou área de espera para o veículo não ficar parado na via enquanto o portão abre.",
+          "Conte ainda a frequência de uso ao longo do dia e quem opera o portão. Uma entrada de carga com movimento constante pede uma solução; um acesso de manutenção aberto poucas vezes por semana pede outra. Fotos da entrada, do piso e dos muros ou pilares existentes ajudam muito na conversa inicial.",
+        ],
+      },
+      {
+        title: "Correr, pivotante ou basculante: o espaço decide",
+        paragraphs: [
+          "O portão de correr desliza sobre trilho e precisa de espaço lateral livre para a folha recolher. O pivotante, de uma ou duas folhas, abre girando e exige área livre no arco de abertura, sem vaga, mercadoria ou passagem de pedestres no caminho. A escolha certa depende do terreno e da operação, não só da preferência estética.",
+          "Em todos os tipos, o projeto define estrutura, reforços, roldanas, trilho, guias e fixações após a avaliação do local. Desconfie de proposta que promete medidas prontas sem conhecer a entrada: portão fora do padrão de uso vira desalinhamento, esforço excessivo e retrabalho, não economia.",
+        ],
+      },
+      {
+        title: "Fechamento, segurança e circulação de pessoas",
+        paragraphs: [
+          "Defina se o fechamento será vazado, em gradil ou chapa, ou fechado, para privacidade e proteção do pátio. Pense também no acesso de pessoas: quando a equipe e os visitantes entram pelo mesmo vão dos caminhões, um portão de pedestres separado organiza a circulação e reduz o risco de alguém atravessar no caminho do veículo.",
+          "Fechaduras, travas e pontos de fixação fazem parte da segurança do conjunto e devem estar no escopo da proposta. Se houver automação prevista, informe desde o início, para que estrutura e instalação sejam pensadas em conjunto com quem executa esse serviço.",
+        ],
+      },
+      {
+        title: "O que comparar nas propostas",
+        paragraphs: [
+          "Compare propostas com o mesmo escopo: projeto, fabricação, montagem, folha, trilho e guias, fechamento, travas e acabamento. Uma proposta sem trilho, sem reforço ou sem acabamento não é mais barata, é menor — e deixa o custo aparecer depois, na manutenção. Pergunte também quem executa a montagem e qual garantia é oferecida.",
+          "Materiais, custos e prazo dependem da avaliação do local e do escopo, e são definidos na proposta. Por isso este artigo não traz preço por metro: sem conhecer vão, altura, tipo de abertura, piso e fechamento, qualquer número seria chute. Envie as informações do seu caso e receba a proposta do seu projeto.",
+        ],
+      },
+      {
+        title: "Como funciona o atendimento com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie o endereço, fotos da entrada, as medidas aproximadas do vão e o tipo de veículo que usa o acesso pelo WhatsApp. A partir daí, a equipe avalia o projeto, o acesso para montagem e o agendamento da visita quando necessária.",
+          "A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km, com projeto, acesso e agendamento avaliados para cada caso. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Portão industrial de correr ou pivotante: qual escolher?",
+        answer:
+          "Depende do espaço: o de correr precisa de área lateral livre para a folha recolher sobre o trilho; o pivotante exige área livre no arco de abertura. Vão, tipo de veículo e frequência de uso orientam a definição no projeto, após a avaliação do local.",
+      },
+      {
+        question: "O que preciso informar para orçar um portão industrial?",
+        answer:
+          "Endereço, fotos da entrada, medidas aproximadas do vão e da altura, tipo de veículo que passa, frequência de uso e como é o piso. Com isso a equipe avalia projeto, acesso e agendamento.",
+      },
+      {
+        question: "Vale separar o acesso de pedestres do portão de veículos?",
+        answer:
+          "Quando equipe e visitantes entram pelo mesmo vão dos caminhões, um portão de pedestres separado organiza a circulação e reduz risco. Informe esse fluxo na conversa inicial para o conjunto ser planejado junto.",
+      },
+      {
+        question: "Como peço um orçamento de portão industrial em Curitiba?",
+        answer:
+          "Envie as informações pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Portões Industriais", url: "/servicos/portoes-industriais" },
+      { name: "Galpões Industriais", url: "/servicos/galpoes-industriais" },
+      {
+        name: "Galpão industrial em Curitiba: passo a passo",
+        url: "/blog/galpao-industrial-em-curitiba-passo-a-passo-do-projeto",
+      },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];

@@ -704,6 +704,39 @@ const drafts: Draft[] = [
       ],
     ],
   },
+  {
+    name: "Novo Mundo",
+    city: "Curitiba",
+    slug: "novo-mundo",
+    topic: "Cobertura metálica no Novo Mundo, em Curitiba: vagas e comércio",
+    description:
+      "Planeje uma cobertura metálica no Novo Mundo, em Curitiba: vagas de comércio, garagem, apoios, calhas e as informações para consultar a Alumimec.",
+    service: 1,
+    sections: [
+      [
+        "Descreva o movimento do imóvel no Novo Mundo",
+        "Explique como o imóvel funciona no Novo Mundo — loja, oficina, prestadora de serviços ou casa — e quem usa a área que será coberta: clientes que param por pouco tempo, equipe o dia todo ou o carro da família. Informe quantos veículos ficam embaixo, se há entrada e saída constante e onde as pessoas descem. É esse movimento que orienta vão, altura e posição dos apoios.",
+      ],
+      [
+        "Apoios e calhas sem travar entrada nem calçada",
+        "Pilar na porta do carro ou água da chuva caindo na entrada afastam cliente e geram reclamação. Indique onde ficam portão, calçada, acesso de pedestres e área de carga ou descarga. Medidas aproximadas e fotos do local ajudam na conversa inicial; fixação na parede ou pilares próprios são definidos no projeto, após a avaliação das condições do imóvel.",
+      ],
+      [
+        "Telha certa para cada uso e proposta completa",
+        "Para vagas de curta permanência, a telha metálica cria sombra fechada com boa durabilidade e baixa manutenção; o policarbonato entra onde a luz natural importa, como área de espera ou de trabalho, e a telha sanduíche termoacústica quando pessoas permanecem embaixo da cobertura. Calhas e rufos conduzem a água sem alagar vaga, calçada ou terreno vizinho. Ao comparar propostas, confira o mesmo escopo — projeto, fabricação, montagem, telhas, calhas e acabamento — sem promessa de preço ou prazo que não esteja na proposta.",
+      ],
+    ],
+    faq: [
+      [
+        "Qual telha usar numa cobertura no Novo Mundo?",
+        "Depende do uso: telha metálica para sombra fechada em vagas, policarbonato onde a luz natural importa e telha sanduíche termoacústica quando conforto térmico e acústico fazem diferença. A definição é do projeto, após a avaliação do local.",
+      ],
+      [
+        "A Alumimec atende o Novo Mundo, em Curitiba?",
+        "Sim, por deslocamento ao local da obra, a partir da sede em São José dos Pinhais. Envie o endereço com CEP, fotos e as medidas aproximadas para que projeto, acesso e agendamento sejam avaliados. Não há outra filial declarada.",
+      ],
+    ],
+  },
 ];
 export const STAGE_THREE_GUIDES: LocalGuide[] = drafts.map((d) => {
   const m = territory.municipalities.find((m) => m.city === d.city)!;
