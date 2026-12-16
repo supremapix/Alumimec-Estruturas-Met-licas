@@ -898,4 +898,84 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "cobertura-para-quadra-esportiva-em-curitiba-como-planejar",
+    title: "Cobertura para quadra esportiva em Curitiba: como planejar",
+    description:
+      "Cobertura para quadra esportiva em Curitiba: vão livre, altura, telha, iluminação e ventilação — o que planejar e informar para orçar com a Alumimec.",
+    date: "2026-12-16",
+    image: "/cobertura-quadra-esportiva-curitiba.svg",
+    imageAlt:
+      "Cobertura metálica para quadra esportiva em Curitiba com estrutura de aço — Alumimec, (41) 99631-5885",
+    intro:
+      "Uma cobertura para quadra esportiva em Curitiba muda o uso do espaço: a quadra da escola, do condomínio, do clube ou da empresa deixa de depender do tempo e passa a ser usada em dias de chuva e de sol forte. Mas cobrir uma quadra não é só colocar telha sobre pilares — é vencer um vão livre grande, sem apoio no meio da área de jogo, com altura suficiente para a bola e ventilação para quem pratica esporte. Neste artigo, a Alumimec mostra como planejar a sua, o que conferir nas propostas e o que enviar para um orçamento bem feito.",
+    sections: [
+      {
+        title: "Vão livre e altura: o ponto de partida do projeto",
+        paragraphs: [
+          "O primeiro dado é a medida da quadra e da área que será coberta: comprimento, largura e o pé-direito livre necessário para a prática — futsal, vôlei e basquete pedem alturas diferentes, e a cobertura não pode invadir a trajetória da bola. Informe também se a área coberta inclui arquibancada, circulação lateral ou só a área de jogo, porque isso muda o tamanho total da estrutura.",
+          "Com vão livre grande, a estrutura metálica é a solução natural: vigas e treliças em aço vencem a distância entre os apoios laterais sem pilar no meio da quadra. Onde os pilares ficam, como são fixados e qual fundação o terreno pede são definições do projeto, após a avaliação do local e do solo.",
+        ],
+      },
+      {
+        title: "Telha, luz natural e ventilação sob a cobertura",
+        paragraphs: [
+          "A telha metálica fecha a sombra e protege da chuva; trechos em policarbonato podem trazer luz natural durante o dia e reduzir a necessidade de iluminação acesa, desde que posicionados para não criar ofuscamento no jogo. A telha sanduíche termoacústica ajuda quando o barulho da chuva na telha ou o calor sob a cobertura incomodam quem usa o espaço por muitas horas.",
+          "Quadra coberta precisa respirar: laterais abertas ou com fechamento parcial mantêm a circulação de ar, e o projeto deve prever como a água da chuva sai do telhado — calhas dimensionadas e condutores que não despejem água na entrada da quadra nem no terreno vizinho.",
+        ],
+      },
+      {
+        title: "Piso, entorno e uso fora do horário de jogo",
+        paragraphs: [
+          "Conte como a quadra é usada além do esporte: festas do condomínio, aulas, eventos da escola ou estacionamento em dias específicos. Esse uso extra orienta iluminação, tomadas, fechamento lateral e até a altura livre. Informe se já existe piso pronto, alambrado, tabelas ou traves fixas que a estrutura precisa respeitar durante a montagem.",
+          "Fotos da quadra, do entorno e dos acessos ajudam muito na conversa inicial: por onde entram os materiais, onde a equipe monta e se há árvores, muros ou redes elétrica e de água no caminho da obra. Em Curitiba e na região metropolitana, araucárias próximas são comuns e o acesso precisa ser avaliado caso a caso.",
+        ],
+      },
+      {
+        title: "O que comparar nas propostas",
+        paragraphs: [
+          "Compare propostas com o mesmo escopo: projeto, fabricação, montagem, estrutura, telhas, calhas e acabamento. Uma proposta sem calha, sem treliça adequada ao vão ou sem acabamento não é mais barata, é menor — e o custo aparece depois, em manutenção e retrabalho. Pergunte quem executa a montagem e qual garantia é oferecida.",
+          "Materiais, custos e prazo dependem da avaliação do local e do escopo, e são definidos na proposta. Por isso este artigo não traz preço por metro: sem conhecer vão, altura, telha e condições do terreno, qualquer número seria chute. Envie as informações do seu caso e receba a proposta do seu projeto.",
+        ],
+      },
+      {
+        title: "Como funciona o atendimento com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie o endereço, fotos da quadra, as medidas aproximadas da área e os esportes praticados pelo WhatsApp. A partir daí, a equipe avalia o projeto, o acesso para montagem e o agendamento da visita quando necessária.",
+          "A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km, com projeto, acesso e agendamento avaliados para cada caso. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "A cobertura de quadra precisa de pilar no meio?",
+        answer:
+          "Não: com vigas e treliças em aço, o projeto vence o vão entre os apoios laterais e mantém a área de jogo livre. O tamanho do vão, a altura e as condições do terreno definem a solução, após a avaliação do local.",
+      },
+      {
+        question: "Qual telha usar numa cobertura para quadra esportiva?",
+        answer:
+          "A telha metálica é a base mais comum; trechos em policarbonato trazem luz natural e a telha sanduíche termoacústica reduz ruído de chuva e calor. A combinação é definida no projeto, conforme o uso da quadra.",
+      },
+      {
+        question: "O que preciso informar para orçar a cobertura da quadra?",
+        answer:
+          "Endereço, fotos da quadra e do entorno, medidas aproximadas da área, altura livre desejada e os esportes praticados. Com isso a equipe avalia projeto, acesso e agendamento.",
+      },
+      {
+        question: "Como peço um orçamento de cobertura para quadra em Curitiba?",
+        answer:
+          "Envie as informações pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      { name: "Galpões Industriais", url: "/servicos/galpoes-industriais" },
+      {
+        name: "Cobertura para área de lazer em Curitiba: como escolher a sua",
+        url: "/blog/cobertura-para-area-de-lazer-em-curitiba-como-escolher",
+      },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
