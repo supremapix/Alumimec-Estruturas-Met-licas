@@ -771,34 +771,34 @@ const drafts: Draft[] = [
     ],
   },
   {
-    name: "Água Verde",
+    name: "Cristo Rei",
     city: "Curitiba",
-    slug: "agua-verde",
-    topic: "Cobertura metálica no Água Verde, em Curitiba: garagem e comércio",
+    slug: "cristo-rei",
+    topic: "Cobertura metálica no Cristo Rei, em Curitiba: vagas e área de lazer",
     description:
-      "Planeje uma cobertura metálica no Água Verde, em Curitiba: garagem de prédios e casas, vagas de comércios e clínicas, apoios, calhas e as informações para consultar a Alumimec.",
+      "Planeje uma cobertura metálica no Cristo Rei, em Curitiba: garagem de casas e prédios, vagas de comércios, área de lazer, apoios, calhas e as informações para consultar a Alumimec.",
     service: 1,
     sections: [
       [
-        "Descreva o uso da área que será coberta no Água Verde",
-        "Explique como funciona o imóvel no Água Verde — casa, prédio residencial, comércio, clínica ou escritório — e quem usa a área que será coberta: o carro da família, moradores do condomínio, clientes que param por pouco tempo ou a equipe o dia todo. Informe quantos veículos ficam embaixo, se há área de lazer, churrasqueira ou circulação coberta no plano e onde as pessoas embarcam e descem. É esse uso que orienta vão, altura e posição dos apoios.",
+        "Descreva o uso da área que será coberta no Cristo Rei",
+        "Explique como funciona o imóvel no Cristo Rei — casa, prédio residencial, comércio ou prestadora de serviços — e quem usa a área que será coberta: o carro da família, moradores do prédio, clientes ou a equipe. Informe quantos veículos ficam embaixo, se a cobertura também protege área de lazer, churrasqueira ou circulação, e onde as pessoas embarcam e descem. É esse uso que orienta vão, altura e posição dos apoios.",
       ],
       [
-        "Apoios e calhas em lotes e prédios com pouco recuo",
-        "No Água Verde, muitos imóveis têm garagem colada na divisa, recuo curto ou pátio compartilhado com o prédio vizinho. Indique onde ficam portão, calçada, rampa da garagem, janelas dos vizinhos e a parede onde a cobertura pode encostar. Pilar em cima da manobra ou água da chuva caindo na entrada geram transtorno todo dia. Medidas aproximadas e fotos do local ajudam na conversa inicial; fixação na parede ou pilares próprios são definidos no projeto, após a avaliação das condições do imóvel.",
+        "Apoios e calhas em ruas movimentadas e lotes estreitos",
+        "O Cristo Rei mistura casas, prédios e comércios em lotes nem sempre largos, com garagem perto da calçada e vizinhos colados. Indique onde ficam portão, rampa, calçada, janelas do vizinho e a parede onde a cobertura pode encostar. Pilar no meio da manobra ou água da chuva despejada na entrada ou no terreno vizinho viram problema diário. Medidas aproximadas e fotos do local ajudam na conversa inicial; fixação na parede ou pilares próprios são definidos no projeto, após a avaliação das condições do imóvel.",
       ],
       [
         "Telha certa para cada uso e proposta completa",
-        "Para garagem e vagas, a telha metálica cria sombra fechada com boa durabilidade e baixa manutenção; o policarbonato entra onde a luz natural importa, como área de lazer, corredor de serviço ou espaço gourmet, e a telha sanduíche termoacústica quando pessoas permanecem embaixo da cobertura e o barulho da chuva incomoda. Calhas e rufos conduzem a água sem alagar a garagem, a calçada ou o terreno vizinho. Ao comparar propostas, confira o mesmo escopo — projeto, fabricação, montagem, telhas, calhas e acabamento — sem promessa de preço ou prazo que não esteja na proposta.",
+        "Para garagem e vagas, a telha metálica cria sombra fechada com boa durabilidade e baixa manutenção; o policarbonato entra onde a luz natural importa, como área de lazer e corredores, e a telha sanduíche termoacústica quando pessoas permanecem embaixo da cobertura, em área gourmet ou espaço de trabalho. Calhas e rufos conduzem a água sem alagar garagem, calçada ou terreno vizinho. Ao comparar propostas, confira o mesmo escopo — projeto, fabricação, montagem, telhas, calhas e acabamento — sem promessa de preço ou prazo que não esteja na proposta.",
       ],
     ],
     faq: [
       [
-        "Qual telha usar numa cobertura no Água Verde?",
+        "Qual telha usar numa cobertura no Cristo Rei?",
         "Depende do uso: telha metálica para sombra fechada em garagem e vagas, policarbonato onde a luz natural importa e telha sanduíche termoacústica quando conforto térmico e acústico fazem diferença. A definição é do projeto, após a avaliação do local.",
       ],
       [
-        "A Alumimec atende o Água Verde, em Curitiba?",
+        "A Alumimec atende o Cristo Rei, em Curitiba?",
         "Sim, por deslocamento ao local da obra, a partir da sede em São José dos Pinhais. Envie o endereço com CEP, fotos e as medidas aproximadas para que projeto, acesso e agendamento sejam avaliados. Não há outra filial declarada.",
       ],
     ],
