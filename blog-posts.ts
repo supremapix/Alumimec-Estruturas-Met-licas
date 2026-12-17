@@ -978,4 +978,84 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "estrutura-residencial-em-aco-em-curitiba-como-planejar",
+    title: "Estrutura residencial em aço em Curitiba: como planejar",
+    description:
+      "Estrutura residencial em aço em Curitiba: projeto, fundação, cobertura, mezanino e ampliações — o que planejar e informar para orçar com a Alumimec.",
+    date: "2026-12-17",
+    image: "/estrutura-residencial-aco-curitiba.svg",
+    imageAlt:
+      "Estrutura residencial em aço em Curitiba com esqueleto metálico de casa — Alumimec, (41) 99631-5885",
+    intro:
+      "Construir ou ampliar uma casa com estrutura residencial em aço em Curitiba é uma escolha cada vez mais comum: o esqueleto metálico é fabricado sob medida, chega pronto para montar e permite vãos maiores, mezaninos e coberturas integradas ao projeto. Mas aço em casa não é improviso — fundação, ligações com a alvenaria, cobertura e acabamento precisam ser pensados juntos desde o início. Neste artigo, a Alumimec mostra como planejar a sua estrutura residencial em aço, o que conferir nas propostas e o que enviar para um orçamento bem feito.",
+    sections: [
+      {
+        title: "Onde o aço entra numa casa: estrutura, cobertura e ampliação",
+        paragraphs: [
+          "A estrutura em aço pode formar o esqueleto completo da casa — pilares e vigas que sustentam lajes, mezanino e telhado — ou entrar em partes do projeto: a cobertura da garagem e da área de lazer, um pergolado, uma escada, o mezanino da sala ou a ampliação de um pavimento. Definir onde o aço entra e onde fica a alvenaria é a primeira decisão, porque ela orienta fundação, projeto e orçamento.",
+          "Em Curitiba e na região metropolitana, o uso mais pedido é misto: base e fechamentos em alvenaria, com cobertura, mezanino e ampliações em aço. Essa combinação aproveita a precisão da estrutura metálica onde ela mais ajuda — vencer vãos, criar área útil e cobrir espaços — sem mudar toda a forma de construir da casa.",
+        ],
+      },
+      {
+        title: "Projeto e fundação: a base da estrutura residencial",
+        paragraphs: [
+          "Toda estrutura residencial em aço começa no projeto: medidas do terreno e da casa, vãos desejados, altura dos pavimentos, posição de escada e mezanino e o tipo de cobertura. É o projeto que define perfil, ligações e pontos de apoio — e é a partir dele que a fabricação acontece sob medida, com as peças identificadas para a montagem.",
+          "A fundação recebe os pilares e precisa ser pensada para as cargas da estrutura e as condições do solo do lote. Informe se o terreno é plano ou em aclive, se já existe construção no local e como é o acesso para entrega e montagem das peças. Fotos do terreno e da casa atual, quando é ampliação, ajudam muito na avaliação inicial.",
+        ],
+      },
+      {
+        title: "Cobertura, mezanino e escada integrados ao projeto",
+        paragraphs: [
+          "Com o esqueleto em aço, a cobertura deixa de ser um item separado: telha metálica, telha sanduíche termoacústica ou trechos em policarbonato são definidos junto com a estrutura, incluindo calhas e rufos para conduzir a água da chuva sem infiltração nas paredes. Quem quer luz natural na área de lazer ou na garagem costuma combinar telha metálica com faixas de policarbonato.",
+          "Mezanino metálico amplia a área útil de salas com pé-direito alto, quartos e home office, e a escada em aço liga os pavimentos com estrutura enxuta e acabamento limpo. Planejar mezanino e escada junto com a estrutura principal evita adaptações depois: posição, largura, guarda-corpo e iluminação entram no mesmo projeto.",
+        ],
+      },
+      {
+        title: "O que comparar nas propostas de estrutura em aço",
+        paragraphs: [
+          "Compare propostas com o mesmo escopo: projeto, fabricação, montagem, estrutura, cobertura, calhas e acabamento. Uma proposta que não inclui cobertura, fundação ou acabamento não é mais barata, é menor — e a diferença aparece no meio da obra. Pergunte quem fabrica, quem monta e qual garantia é oferecida sobre a estrutura.",
+          "Materiais, custos e prazo dependem das medidas, dos vãos, da cobertura escolhida e das condições do terreno, e são definidos na proposta. Por isso este artigo não traz preço por metro: sem conhecer o projeto, qualquer número seria chute. Envie as informações do seu caso e receba a proposta da sua obra.",
+        ],
+      },
+      {
+        title: "Como funciona o atendimento com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie o endereço, fotos do terreno ou da casa, as medidas aproximadas e o que você quer construir ou ampliar pelo WhatsApp. A partir daí, a equipe avalia o projeto, o acesso para montagem e o agendamento da visita quando necessária.",
+          "A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km, com projeto, acesso e agendamento avaliados para cada caso. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "A estrutura residencial em aço substitui toda a alvenaria?",
+        answer:
+          "Pode formar o esqueleto completo da casa ou entrar em partes do projeto, como cobertura, mezanino, escada e ampliação, combinada com a alvenaria. A definição é do projeto, após a avaliação do terreno e do que será construído.",
+      },
+      {
+        question: "Dá para ampliar uma casa existente com estrutura em aço?",
+        answer:
+          "Sim: ampliações, mezaninos e coberturas em aço são usos frequentes em casas prontas. É preciso avaliar a construção atual, os pontos de apoio e o acesso para montagem antes de definir a solução.",
+      },
+      {
+        question: "O que preciso informar para orçar uma estrutura residencial em aço?",
+        answer:
+          "Endereço, fotos do terreno ou da casa, medidas aproximadas, o que será construído ou ampliado e a cobertura desejada. Com isso a equipe avalia projeto, acesso e agendamento.",
+      },
+      {
+        question: "Como peço um orçamento de estrutura residencial em Curitiba?",
+        answer:
+          "Envie as informações pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br. A Alumimec atende Curitiba e a região metropolitana, em raio de até 80 km, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Estruturas Residenciais", url: "/servicos/estruturas-residenciais" },
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      {
+        name: "Estrutura metálica ou alvenaria: qual vale mais a pena para a sua obra",
+        url: "/blog/estrutura-metalica-ou-alvenaria-qual-vale-mais-a-pena",
+      },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
