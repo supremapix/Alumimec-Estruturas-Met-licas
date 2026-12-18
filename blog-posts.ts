@@ -1058,4 +1058,84 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "cobertura-para-galpao-rural-em-curitiba-e-regiao-como-planejar",
+    title: "Cobertura para galpão rural na região de Curitiba: como planejar",
+    description:
+      "Cobertura para galpão rural em Curitiba e região: estrutura metálica para máquinas, insumos e produção — vãos, altura, telhas, acesso e o que informar para orçar com a Alumimec.",
+    date: "2026-12-18",
+    image: "/cobertura-galpao-rural-curitiba.svg",
+    imageAlt:
+      "Cobertura para galpão rural em estrutura metálica na região de Curitiba — Alumimec, (41) 99631-5885",
+    intro:
+      "Um galpão rural bem coberto protege máquinas, insumos, feno, ração e a produção de todos os dias — e a estrutura metálica é a forma mais prática de vencer grandes vãos sem pilares no meio do caminho. Na região metropolitana de Curitiba e no entorno rural de São José dos Pinhais, Colombo, Araucária, Campo Largo, Lapa e Mandirituba, propriedades de todos os tamanhos usam galpões em aço para guardar trator, colheitadeira, implementos e estoque. Neste artigo, a Alumimec mostra como planejar a cobertura do seu galpão rural: o que definir no projeto, qual telha faz sentido para cada uso e o que enviar para um orçamento bem feito.",
+    sections: [
+      {
+        title: "Para que o galpão rural vai servir: máquinas, insumos ou produção",
+        paragraphs: [
+          "O primeiro passo é listar o uso real do galpão: guardar trator e implementos, armazenar feno, ração e insumos, abrigar a produção, oficina da propriedade ou uma mistura de tudo. Cada uso pede uma coisa da cobertura e da estrutura — altura livre para a máquina mais alta entrar, vão livre sem pilares onde o trator manobra, e área de sombra e ventilação onde pessoas trabalham ou produtos ficam armazenados.",
+          "Informe também o que pode entrar no futuro: uma máquina maior, um mezanino para estoque leve ou a ampliação de um dos lados. Galpão rural em estrutura metálica é pensado por módulos, e prever a ampliação no projeto sai muito mais simples do que adaptar depois uma estrutura que não foi feita para crescer.",
+        ],
+      },
+      {
+        title: "Vãos, altura e apoios: o coração do projeto",
+        paragraphs: [
+          "Em galpão rural, vão livre é liberdade de manobra: quanto menos pilares no meio, mais fácil entrar com trator, carreta e implementos e reorganizar o espaço conforme a safra e a rotina da propriedade. O projeto define o vão, a altura do pé-direito e a posição dos apoios a partir das medidas do terreno, das máquinas que vão circular e do tipo de cobertura escolhido.",
+          "A fundação recebe os pilares e precisa considerar o solo da propriedade — terra batida, cascalho ou piso — e o acesso para entrega e montagem das peças, que em área rural pode envolver estrada de chão e porteira estreita. Fotos do local, medidas aproximadas do terreno e a distância até a estrada ajudam a equipe a avaliar tudo isso já na conversa inicial.",
+        ],
+      },
+      {
+        title: "Qual telha usar na cobertura rural",
+        paragraphs: [
+          "A telha metálica é a escolha mais comum no galpão rural: fecha grandes áreas com sombra completa, tem boa durabilidade e manutenção simples. Onde a luz natural ajuda no trabalho diário — oficina, área de manejo ou classificação da produção — faixas de policarbonato entram combinadas com a telha metálica, sem abrir mão da proteção contra a chuva.",
+          "Quando pessoas permanecem muitas horas sob a cobertura, a telha sanduíche termoacústica reduz calor e ruído de chuva e granizo sobre o telhado. Calhas dimensionadas para o tamanho do telhado conduzem a água para longe da área de trabalho e das paredes, evitando lama na entrada e infiltração nos insumos armazenados.",
+        ],
+      },
+      {
+        title: "O que comparar nas propostas de galpão rural",
+        paragraphs: [
+          "Compare propostas com o mesmo escopo: projeto, fabricação, montagem, estrutura, cobertura, calhas e acabamento. Uma proposta sem cobertura, sem calhas ou sem montagem não é mais barata, é menor — e a diferença aparece no meio da obra, com o galpão aberto e a safra para guardar. Pergunte quem fabrica, quem monta e como fica a ampliação futura.",
+          "Materiais, custos e prazo dependem das medidas, do vão, da altura, da cobertura escolhida e das condições do terreno e do acesso, e são definidos na proposta. Por isso este artigo não traz preço por metro: sem conhecer a propriedade e o uso do galpão, qualquer número seria chute. Envie as informações do seu caso e receba a proposta da sua obra.",
+        ],
+      },
+      {
+        title: "Como funciona o atendimento com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie a localidade da propriedade, fotos do terreno, as medidas aproximadas do galpão e o que será guardado ou produzido nele pelo WhatsApp. A partir daí, a equipe avalia o projeto, o acesso para entrega e montagem e o agendamento da visita quando necessária.",
+          "A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km, com projeto, acesso e agendamento avaliados para cada caso. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Dá para fazer galpão rural sem pilares no meio?",
+        answer:
+          "Sim: a estrutura metálica permite grandes vãos livres, definidos no projeto conforme as medidas do galpão e as máquinas que vão circular. Quanto menos pilares internos, mais livre fica a manobra e o armazenamento.",
+      },
+      {
+        question: "Qual a melhor telha para cobertura de galpão rural?",
+        answer:
+          "A telha metálica é a mais usada pela durabilidade e pela sombra completa; o policarbonato entra em faixas onde a luz natural ajuda, e a telha sanduíche termoacústica quando pessoas trabalham por muitas horas sob a cobertura. A definição é do projeto, após a avaliação do uso e do local.",
+      },
+      {
+        question: "O que preciso informar para orçar um galpão rural?",
+        answer:
+          "Localidade da propriedade, fotos do terreno, medidas aproximadas, altura necessária para as máquinas, o que será guardado ou produzido e como é o acesso para entrega e montagem. Com isso a equipe avalia projeto, acesso e agendamento.",
+      },
+      {
+        question: "A Alumimec atende propriedades rurais fora de Curitiba?",
+        answer:
+          "Sim: o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km a partir da sede em São José dos Pinhais. Envie as informações pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Galpões Industriais", url: "/servicos/galpoes-industriais" },
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      {
+        name: "Galpão industrial em Curitiba: passo a passo do projeto à montagem",
+        url: "/blog/galpao-industrial-em-curitiba-passo-a-passo-do-projeto",
+      },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
