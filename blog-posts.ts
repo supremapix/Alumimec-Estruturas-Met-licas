@@ -1138,4 +1138,84 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "telhado-metalico-residencial-em-curitiba-como-planejar",
+    title: "Telhado metálico residencial em Curitiba: como planejar",
+    description:
+      "Telhado metálico residencial em Curitiba: estrutura em aço, telha metálica, sanduíche ou policarbonato, caimento, calhas e o que informar para orçar com a Alumimec.",
+    date: "2026-12-19",
+    image: "/telhado-metalico-residencial-curitiba.svg",
+    imageAlt:
+      "Telhado metálico residencial em estrutura de aço em Curitiba — Alumimec, (41) 99631-5885",
+    intro:
+      "Trocar ou construir o telhado é uma das decisões que mais pesam numa casa: é ele que protege tudo o que está embaixo, todos os dias, faça sol ou chuva. Em Curitiba e na região metropolitana, o telhado metálico residencial ganhou espaço porque a estrutura em aço é leve, vence vãos com poucos apoios e recebe telhas de perfis e acabamentos variados, do visual clássico ao contemporâneo. Neste artigo, a Alumimec mostra como planejar o telhado metálico da sua casa: o que definir no projeto, qual telha faz sentido para cada família e o que enviar para um orçamento bem feito, sem chute de preço ou prazo.",
+    sections: [
+      {
+        title: "Quando o telhado metálico faz sentido numa casa",
+        paragraphs: [
+          "O telhado metálico residencial atende tanto a casa nova, ainda no projeto, quanto a reforma de um telhado antigo com infiltração, telhas quebradas ou estrutura de madeira comprometida. Como o aço é mais leve que a estrutura tradicional para o mesmo vão, muitas reformas ganham um telhado novo sem sobrecarregar paredes e fundação — o que só é confirmado após a avaliação das condições do imóvel.",
+          "Ele também é a escolha natural quando a casa vai crescer: um pavimento novo, a cobertura da área gourmet, a ampliação da garagem ou o fechamento de um terraço. A estrutura é pensada por módulos e conversa bem com as outras frentes da casa, como coberturas de garagem, pergolados e mezaninos internos.",
+        ],
+      },
+      {
+        title: "Estrutura, caimento e apoios: o que o projeto define",
+        paragraphs: [
+          "Antes da telha, vem a estrutura: terças, caibros metálicos e apoios são dimensionados conforme o vão da casa, o caimento necessário para a água correr sem empoçar e o peso do conjunto escolhido. Caimento insuficiente é a causa mais comum de infiltração em telhado novo, por isso ele é definido no projeto, e não improvisado na montagem.",
+          "Informe na conversa inicial as medidas aproximadas da área a cobrir, se há laje, forro ou telhado antigo para remover, e onde ficam paredes, vigas e os pontos onde a estrutura pode apoiar. Fotos da casa por fora e do telhado atual, quando houver, ajudam a equipe a avaliar acesso, apoios e o estado do que já existe antes da visita.",
+        ],
+      },
+      {
+        title: "Qual telha escolher para o telhado da casa",
+        paragraphs: [
+          "A telha metálica tradicional fecha o telhado com sombra completa, boa durabilidade e manutenção simples, em perfis que combinam com casas de estilos variados. Onde o conforto dentro de casa é prioridade — quartos sob o telhado, home office ou área gourmet integrada — a telha sanduíche termoacústica reduz o calor que passa para o ambiente e o ruído da chuva e do granizo sobre a cobertura.",
+          "Faixas de policarbonato entram pontualmente onde a luz natural faz falta, como corredores, lavanderia coberta ou a transição para a área de lazer, sem abrir mão da proteção contra a chuva. Calhas e rufos dimensionados para o tamanho do telhado conduzem a água para longe das paredes e das fundações, evitando infiltração, mofo e respingo na fachada.",
+        ],
+      },
+      {
+        title: "O que comparar nas propostas de telhado residencial",
+        paragraphs: [
+          "Compare propostas com o mesmo escopo: projeto, estrutura, telhas, calhas, rufos, remoção do telhado antigo quando houver, fabricação, montagem e acabamento. Uma proposta que não inclui calhas, rufos ou a estrutura completa não é mais barata, é menor — e a diferença aparece com a casa aberta no meio da obra.",
+          "Materiais, custos e prazo dependem das medidas, do vão, do caimento, da telha escolhida e das condições da casa e do acesso, e são definidos na proposta. Por isso este artigo não traz preço por metro: sem conhecer a casa e o telhado, qualquer número seria chute. Envie as informações do seu caso e receba a proposta da sua obra.",
+        ],
+      },
+      {
+        title: "Como funciona o atendimento com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie o bairro e a cidade da casa, fotos do telhado atual ou do local da obra, as medidas aproximadas da área e o que você espera do telhado novo pelo WhatsApp. A partir daí, a equipe avalia o projeto, os apoios, o acesso para entrega e montagem e o agendamento da visita quando necessária.",
+          "A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km, com projeto, acesso e agendamento avaliados para cada caso. O orçamento pode ser solicitado pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Telhado metálico esquenta muito a casa?",
+        answer:
+          "Depende da telha e do conjunto: a telha sanduíche termoacústica foi feita justamente para reduzir a passagem de calor e o ruído da chuva. Forro, ventilação do telhado e o perfil da telha também influenciam, e são avaliados no projeto conforme o uso de cada ambiente.",
+      },
+      {
+        question: "Dá para trocar um telhado antigo por um metálico?",
+        answer:
+          "Em muitos casos, sim: a estrutura em aço é leve e pode aproveitar apoios existentes, mas isso só é confirmado após a avaliação das condições das paredes, da laje e do telhado atual. Fotos e medidas aproximadas ajudam já na conversa inicial.",
+      },
+      {
+        question: "O que preciso informar para orçar um telhado residencial?",
+        answer:
+          "Bairro e cidade da casa, fotos do telhado atual ou do local, medidas aproximadas da área a cobrir, se há telhado antigo para remover e qual conforto você espera (sombra, calor, ruído). Com isso a equipe avalia projeto, apoios, acesso e agendamento.",
+      },
+      {
+        question: "A Alumimec atende casas fora de Curitiba?",
+        answer:
+          "Sim: o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km a partir da sede em São José dos Pinhais. Envie as informações pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+      },
+    ],
+    related: [
+      { name: "Estruturas Residenciais", url: "/servicos/estruturas-residenciais" },
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      {
+        name: "Estrutura residencial em aço em Curitiba: como planejar",
+        url: "/blog/estrutura-residencial-em-aco-em-curitiba-como-planejar",
+      },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
