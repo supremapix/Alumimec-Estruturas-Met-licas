@@ -836,6 +836,39 @@ const drafts: Draft[] = [
       ],
     ],
   },
+  {
+    name: "Cabral",
+    city: "Curitiba",
+    slug: "cabral",
+    topic: "Cobertura metálica no Cabral, em Curitiba: garagem e comércio",
+    description:
+      "Planeje uma cobertura metálica no Cabral, em Curitiba: garagem de casas e prédios, vagas de comércios e clínicas, apoios, calhas e as informações para consultar a Alumimec.",
+    service: 1,
+    sections: [
+      [
+        "Descreva o uso da área que será coberta no Cabral",
+        "Explique como funciona o imóvel no Cabral — casa, prédio residencial, comércio, clínica ou prestadora de serviços num bairro tradicional entre o Centro e a região norte — e quem usa a área que será coberta: o carro da família, moradores do prédio, clientes ou a equipe. Informe quantos veículos ficam embaixo, se a cobertura também protege entrada, área de lazer ou circulação, e onde as pessoas embarcam e descem. É esse uso que orienta vão, altura e posição dos apoios.",
+      ],
+      [
+        "Apoios e calhas em lotes consolidados e vizinhos próximos",
+        "O Cabral mistura casas antigas, prédios e comércios em lotes consolidados, com garagem perto da calçada e vizinhos próximos. Indique onde ficam portão, rampa, calçada, janelas do vizinho e a parede onde a cobertura pode encostar. Pilar no meio da manobra ou água da chuva despejada na entrada ou no terreno vizinho viram problema diário. Medidas aproximadas e fotos do local ajudam na conversa inicial; fixação na parede ou pilares próprios são definidos no projeto, após a avaliação das condições do imóvel.",
+      ],
+      [
+        "Telha certa para cada uso e proposta completa",
+        "Para garagem e vagas, a telha metálica cria sombra fechada com boa durabilidade e baixa manutenção; o policarbonato entra onde a luz natural importa, como entradas, corredores e área de lazer, e a telha sanduíche termoacústica quando pessoas permanecem embaixo da cobertura, em área gourmet ou espaço de trabalho. Calhas e rufos conduzem a água sem alagar garagem, calçada ou terreno vizinho. Ao comparar propostas, confira o mesmo escopo — projeto, fabricação, montagem, telhas, calhas e acabamento — sem promessa de preço ou prazo que não esteja na proposta.",
+      ],
+    ],
+    faq: [
+      [
+        "Qual telha usar numa cobertura no Cabral?",
+        "Depende do uso: telha metálica para sombra fechada em garagem e vagas, policarbonato onde a luz natural importa e telha sanduíche termoacústica quando conforto térmico e acústico fazem diferença. A definição é do projeto, após a avaliação do local.",
+      ],
+      [
+        "A Alumimec atende o Cabral, em Curitiba?",
+        "Sim, por deslocamento ao local da obra, a partir da sede em São José dos Pinhais. Envie o endereço com CEP, fotos e as medidas aproximadas para que projeto, acesso e agendamento sejam avaliados. Não há outra filial declarada.",
+      ],
+    ],
+  },
 ];
 export const STAGE_THREE_GUIDES: LocalGuide[] = drafts.map((d) => {
   const m = territory.municipalities.find((m) => m.city === d.city)!;
