@@ -1218,4 +1218,84 @@ export const BLOG_POSTS: BlogPost[] = [
       { name: "Municípios atendidos", url: "/atendimento" },
     ],
   },
+  {
+    slug: "manutencao-de-cobertura-metalica-em-curitiba-como-planejar",
+    title: "Manutenção de cobertura metálica em Curitiba: como planejar",
+    description:
+      "Manutenção de cobertura metálica em Curitiba: sinais de desgaste, inspeção de telhas, calhas, fixações e estrutura, e o que informar para avaliar com a Alumimec.",
+    date: "2026-12-20",
+    image: "/manutencao-cobertura-metalica-curitiba.svg",
+    imageAlt:
+      "Manutenção de cobertura metálica em estrutura de aço em Curitiba — Alumimec, (41) 99631-5885",
+    intro:
+      "Uma cobertura metálica bem feita dura muitos anos, mas não é uma peça para esquecer depois da montagem: chuva forte, vento, folhas acumuladas e o desgaste natural das fixações cobram inspeção periódica. Em Curitiba e na região metropolitana, onde a chuva é frequente e o granizo aparece sem avisar, a manutenção preventiva é o que separa um reparo simples de uma troca completa de telhas. Neste artigo, a Alumimec mostra como planejar a manutenção da sua cobertura metálica: quais sinais observar, o que a inspeção verifica e o que enviar para uma avaliação bem feita, sem chute de preço ou prazo.",
+    sections: [
+      {
+        title: "Sinais de que a cobertura pede manutenção",
+        paragraphs: [
+          "Goteira que aparece só em chuva com vento, mancha nova no forro, telha levantada ou batendo, calha transbordando e água escorrendo pela parede são os sinais mais comuns de que algo mudou na cobertura. Ferrugem em parafusos, rufos soltos e vedação ressecada também merecem atenção, mesmo sem vazamento aparente: são pontos por onde a água entra devagar e estraga forro, parede e o que está guardado embaixo.",
+          "Depois de temporal ou granizo forte, vale uma olhada mesmo sem sinal interno: telha amassada, policarbonato trincado e calha entupida de folhas aparecem primeiro por fora. Quanto antes o problema é identificado, menor tende a ser a intervenção — trocar uma telha ou refazer uma vedação é bem diferente de substituir um trecho inteiro da cobertura.",
+        ],
+      },
+      {
+        title: "O que a inspeção de uma cobertura metálica verifica",
+        paragraphs: [
+          "A inspeção começa pelas telhas: estado do perfil, amassados, trincas no policarbonato quando houver, e o caimento — água empoçada indica que algo cedeu ou foi montado fora do nível. Em seguida vêm as fixações: parafusos com vedação, que perdem a borracha com o tempo, são a origem mais frequente de infiltração pontual em cobertura metálica.",
+          "Calhas, rufos e condutores entram na mesma verificação: calha subdimensionada ou entupida devolve a água para dentro da cobertura e para a fachada. Por fim, a estrutura em aço é observada em apoios, soldas e pintura, para identificar corrosão inicial antes que ela avance. Cada item encontrado entra no escopo do reparo, para a proposta comparar exatamente o que será feito.",
+        ],
+      },
+      {
+        title: "Manutenção preventiva, reparo ou troca da cobertura",
+        paragraphs: [
+          "Nem toda cobertura com problema precisa ser trocada. Quando estrutura e caimento estão bons, a manutenção resolve com troca de telhas danificadas, substituição de fixações e vedações, limpeza e desobstrução de calhas e retoque de pintura nos pontos de corrosão. É o caminho mais comum em coberturas de garagem, estacionamento, área de lazer e galpão com alguns anos de uso.",
+          "A troca parcial ou total entra em cena quando as telhas perderam a função em área grande, o caimento está comprometido ou a estrutura apresenta corrosão avançada. Nesses casos, a avaliação define o que se aproveita — muitas vezes a estrutura em aço é mantida e só o fechamento é substituído. A decisão é técnica e depende do estado real da cobertura, confirmado na avaliação do local.",
+        ],
+      },
+      {
+        title: "Cuidados simples que aumentam a vida da cobertura",
+        paragraphs: [
+          "Manter calhas e condutores livres de folhas e sujeira é o cuidado de maior impacto, principalmente em imóveis com árvores próximas, comuns nos bairros arborizados de Curitiba e da região metropolitana. Água represada pesa, transborda e acelera a corrosão de fixações e bordas de telha.",
+          "Evite apoiar peso, antenas ou equipamentos sobre as telhas sem orientação, e não pise diretamente sobre telha metálica ou policarbonato: além do risco de acidente, o pisoteio amassa o perfil e trinca o material. Ao notar qualquer sinal dos listados neste artigo, registre fotos do ponto exato — elas ajudam a equipe a entender o problema já na primeira conversa.",
+        ],
+      },
+      {
+        title: "Como funciona a avaliação com a Alumimec",
+        paragraphs: [
+          "O primeiro passo é a conversa inicial: envie pelo WhatsApp fotos da cobertura por cima quando for seguro, do ponto de vazamento por dentro, das calhas e da estrutura, junto com o bairro e a cidade do imóvel e a idade aproximada da cobertura, se souber. Com isso, a equipe avalia se o caso é de manutenção, reparo ou substituição e o que precisa ser verificado no local.",
+          "A sede fica no bairro Afonso Pena, em São José dos Pinhais, e o atendimento é por deslocamento ao local da obra, em Curitiba e na região metropolitana, em raio de até 80 km, com projeto, acesso e agendamento avaliados para cada caso. O contato pode ser feito pelo WhatsApp (41) 99631-5885, pelo telefone (41) 99722-1079 ou pelo e-mail contato@alumimec.com.br, de segunda a sexta, das 8:00 às 17:30.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "De quanto em quanto tempo devo inspecionar a cobertura metálica?",
+        answer:
+          "Uma inspeção visual anual e uma olhada extra depois de temporal ou granizo forte são uma boa rotina. Coberturas sob árvores ou com histórico de vazamento merecem atenção mais frequente, principalmente nas calhas e nas fixações.",
+      },
+      {
+        question: "Goteira em cobertura metálica é sempre telha furada?",
+        answer:
+          "Não: a causa mais comum é a vedação dos parafusos de fixação ressecada, seguida de rufo solto e calha entupida ou subdimensionada. Por isso a inspeção verifica fixações, rufos e calhas antes de concluir que a telha precisa ser trocada.",
+      },
+      {
+        question: "Dá para trocar só as telhas e manter a estrutura?",
+        answer:
+          "Em muitos casos, sim: se a estrutura em aço e o caimento estiverem em bom estado, o fechamento pode ser substituído aproveitando os apoios existentes. Isso só é confirmado após a avaliação das condições da estrutura e das fixações.",
+      },
+      {
+        question: "O que preciso informar para avaliar a manutenção da minha cobertura?",
+        answer:
+          "Bairro e cidade do imóvel, fotos do ponto de vazamento por dentro e da cobertura por fora quando for seguro, a idade aproximada da cobertura e há quanto tempo o sinal apareceu. Com isso a equipe avalia o tipo de intervenção e o agendamento da visita.",
+      },
+    ],
+    related: [
+      { name: "Coberturas Metálicas", url: "/servicos/coberturas-metalicas" },
+      { name: "Estruturas Residenciais", url: "/servicos/estruturas-residenciais" },
+      {
+        name: "Telhado metálico residencial em Curitiba: como planejar",
+        url: "/blog/telhado-metalico-residencial-em-curitiba-como-planejar",
+      },
+      { name: "Municípios atendidos", url: "/atendimento" },
+    ],
+  },
 ];
